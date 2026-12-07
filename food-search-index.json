@@ -3046,5 +3046,1301 @@
     "roman": "Chini, sada",
     "category": "Miscellaneous",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/sugar-white-15-0008/"
+  },
+  {
+    "code": "01_USDA_173904",
+    "name_bn": "ওটস, শুকনা",
+    "name_en": "Cereals, oats, regular and quick, not fortified, dry",
+    "roman": "",
+    "category": "Cereals and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=01_USDA_173904"
+  },
+  {
+    "code": "01_USDA_173905",
+    "name_bn": "ওটস, পানিতে সিদ্ধ",
+    "name_en": "Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt",
+    "roman": "",
+    "category": "Cereals and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=01_USDA_173905"
+  },
+  {
+    "code": "01_USDA_168874",
+    "name_bn": "কুইনোয়া, শুকনা",
+    "name_en": "Quinoa, uncooked",
+    "roman": "",
+    "category": "Cereals and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=01_USDA_168874"
+  },
+  {
+    "code": "01_USDA_168917",
+    "name_bn": "কুইনোয়া, সিদ্ধ",
+    "name_en": "Quinoa, cooked",
+    "roman": "",
+    "category": "Cereals and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=01_USDA_168917"
+  },
+  {
+    "code": "01_USDA_170286",
+    "name_bn": "বাকহুইট, শুকনা",
+    "name_en": "Buckwheat",
+    "roman": "",
+    "category": "Cereals and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=01_USDA_170286"
+  },
+  {
+    "code": "01_USDA_170686",
+    "name_bn": "বাকহুইট, ভাজা দানা সিদ্ধ",
+    "name_en": "Buckwheat groats, roasted, cooked",
+    "roman": "",
+    "category": "Cereals and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=01_USDA_170686"
+  },
+  {
+    "code": "01_USDA_170284",
+    "name_bn": "পার্ল বার্লি, শুকনা",
+    "name_en": "Barley, pearled, raw",
+    "roman": "",
+    "category": "Cereals and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=01_USDA_170284"
+  },
+  {
+    "code": "01_USDA_170285",
+    "name_bn": "পার্ল বার্লি, সিদ্ধ",
+    "name_en": "Barley, pearled, cooked",
+    "roman": "",
+    "category": "Cereals and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=01_USDA_170285"
+  },
+  {
+    "code": "01_USDA_169736",
+    "name_bn": "পাস্তা, শুকনা (এনরিচড)",
+    "name_en": "Pasta, dry, enriched",
+    "roman": "",
+    "category": "Cereals and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=01_USDA_169736"
+  },
+  {
+    "code": "01_USDA_169737",
+    "name_bn": "পাস্তা, সিদ্ধ, লবণ ছাড়া (এনরিচড)",
+    "name_en": "Pasta, cooked, enriched, without added salt",
+    "roman": "",
+    "category": "Cereals and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=01_USDA_169737"
+  },
+  {
+    "code": "01_USDA_172688",
+    "name_bn": "হোল-হুইট পাউরুটি",
+    "name_en": "Bread, whole-wheat, commercially prepared",
+    "roman": "",
+    "category": "Cereals and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=01_USDA_172688"
+  },
+  {
+    "code": "01_USDA_169699",
+    "name_bn": "কুসকুস, শুকনা",
+    "name_en": "Couscous, dry",
+    "roman": "",
+    "category": "Cereals and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=01_USDA_169699"
+  },
+  {
+    "code": "01_USDA_169700",
+    "name_bn": "কুসকুস, সিদ্ধ",
+    "name_en": "Couscous, cooked",
+    "roman": "",
+    "category": "Cereals and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=01_USDA_169700"
+  },
+  {
+    "code": "01_USDA_170688",
+    "name_bn": "বুলগার, শুকনা",
+    "name_en": "Bulgur, dry",
+    "roman": "",
+    "category": "Cereals and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=01_USDA_170688"
+  },
+  {
+    "code": "01_USDA_170287",
+    "name_bn": "বুলগার, সিদ্ধ",
+    "name_en": "Bulgur, cooked",
+    "roman": "",
+    "category": "Cereals and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=01_USDA_170287"
+  },
+  {
+    "code": "01_USDA_169742",
+    "name_bn": "রাইস নুডলস, শুকনা",
+    "name_en": "Rice noodles, dry",
+    "roman": "",
+    "category": "Cereals and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=01_USDA_169742"
+  },
+  {
+    "code": "01_USDA_168914",
+    "name_bn": "রাইস নুডলস, সিদ্ধ",
+    "name_en": "Rice noodles, cooked",
+    "roman": "",
+    "category": "Cereals and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=01_USDA_168914"
+  },
+  {
+    "code": "01_USDA_174288",
+    "name_bn": "বেসন, ছোলার ময়দা",
+    "name_en": "Chickpea flour (besan)",
+    "roman": "",
+    "category": "Cereals and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=01_USDA_174288"
+  },
+  {
+    "code": "01_USDA_168884",
+    "name_bn": "রাই, দানা",
+    "name_en": "Rye grain",
+    "roman": "",
+    "category": "Cereals and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=01_USDA_168884"
+  },
+  {
+    "code": "01_USDA_172684",
+    "name_bn": "রাই ব্রেড",
+    "name_en": "Bread, rye",
+    "roman": "",
+    "category": "Cereals and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=01_USDA_172684"
+  },
+  {
+    "code": "02_USDA_173744",
+    "name_bn": "রাজমা, শুকনা",
+    "name_en": "Beans, kidney, red, mature seeds, raw",
+    "roman": "",
+    "category": "Pulses, legumes and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=02_USDA_173744"
+  },
+  {
+    "code": "02_USDA_175194",
+    "name_bn": "রাজমা, সিদ্ধ, লবণ ছাড়া",
+    "name_en": "Beans, kidney, red, mature seeds, cooked, boiled, without salt",
+    "roman": "",
+    "category": "Pulses, legumes and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=02_USDA_175194"
+  },
+  {
+    "code": "02_USDA_173734",
+    "name_bn": "ব্ল্যাক বিনস, শুকনা",
+    "name_en": "Beans, black, mature seeds, raw",
+    "roman": "",
+    "category": "Pulses, legumes and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=02_USDA_173734"
+  },
+  {
+    "code": "02_USDA_173735",
+    "name_bn": "ব্ল্যাক বিনস, সিদ্ধ",
+    "name_en": "Beans, black, mature seeds, cooked, boiled, without salt",
+    "roman": "",
+    "category": "Pulses, legumes and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=02_USDA_173735"
+  },
+  {
+    "code": "02_USDA_175203",
+    "name_bn": "সাদা বিনস, সিদ্ধ",
+    "name_en": "Beans, white, mature seeds, cooked, boiled, without salt",
+    "roman": "",
+    "category": "Pulses, legumes and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=02_USDA_175203"
+  },
+  {
+    "code": "02_USDA_173758",
+    "name_bn": "বরবটির শুকনা বীজ",
+    "name_en": "Cowpeas, common (blackeyes, crowder, southern), mature seeds, raw",
+    "roman": "",
+    "category": "Pulses, legumes and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=02_USDA_173758"
+  },
+  {
+    "code": "02_USDA_173759",
+    "name_bn": "বরবটির শুকনা বীজ, সিদ্ধ",
+    "name_en": "Cowpeas, common (blackeyes, crowder, southern), mature seeds, cooked, boiled, without salt",
+    "roman": "",
+    "category": "Pulses, legumes and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=02_USDA_173759"
+  },
+  {
+    "code": "02_USDA_175200",
+    "name_bn": "পিন্টো বিনস, সিদ্ধ",
+    "name_en": "Beans, pinto, mature seeds, cooked, boiled, without salt",
+    "roman": "",
+    "category": "Pulses, legumes and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=02_USDA_175200"
+  },
+  {
+    "code": "02_USDA_168411",
+    "name_bn": "এডামামে, প্রস্তুত",
+    "name_en": "Edamame, frozen, prepared",
+    "roman": "",
+    "category": "Pulses, legumes and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=02_USDA_168411"
+  },
+  {
+    "code": "02_USDA_172475",
+    "name_bn": "টোফু, ফার্ম, ক্যালসিয়াম সালফেট",
+    "name_en": "Tofu, raw, firm, prepared with calcium sulfate",
+    "roman": "",
+    "category": "Pulses, legumes and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=02_USDA_172475"
+  },
+  {
+    "code": "02_USDA_172476",
+    "name_bn": "টোফু, রেগুলার, ক্যালসিয়াম সালফেট",
+    "name_en": "Tofu, raw, regular, prepared with calcium sulfate",
+    "roman": "",
+    "category": "Pulses, legumes and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=02_USDA_172476"
+  },
+  {
+    "code": "02_USDA_174272",
+    "name_bn": "টেম্পে, কাঁচা",
+    "name_en": "Tempeh",
+    "roman": "",
+    "category": "Pulses, legumes and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=02_USDA_174272"
+  },
+  {
+    "code": "02_USDA_174289",
+    "name_bn": "হুমাস, বাণিজ্যিক",
+    "name_en": "Hummus, commercial",
+    "roman": "",
+    "category": "Pulses, legumes and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=02_USDA_174289"
+  },
+  {
+    "code": "02_USDA_172425",
+    "name_bn": "মট বিন, শুকনা",
+    "name_en": "Mothbeans, mature seeds, raw",
+    "roman": "",
+    "category": "Pulses, legumes and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=02_USDA_172425"
+  },
+  {
+    "code": "03_USDA_170379",
+    "name_bn": "ব্রকলি, কাঁচা",
+    "name_en": "Broccoli, raw",
+    "roman": "",
+    "category": "Vegetables and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=03_USDA_170379"
+  },
+  {
+    "code": "03_USDA_169967",
+    "name_bn": "ব্রকলি, সিদ্ধ",
+    "name_en": "Broccoli, cooked, boiled, drained, without salt",
+    "roman": "",
+    "category": "Vegetables and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=03_USDA_169967"
+  },
+  {
+    "code": "03_USDA_170427",
+    "name_bn": "ক্যাপসিকাম, সবুজ",
+    "name_en": "Peppers, sweet, green, raw",
+    "roman": "",
+    "category": "Vegetables and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=03_USDA_170427"
+  },
+  {
+    "code": "03_USDA_170108",
+    "name_bn": "ক্যাপসিকাম, লাল",
+    "name_en": "Peppers, sweet, red, raw",
+    "roman": "",
+    "category": "Vegetables and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=03_USDA_170108"
+  },
+  {
+    "code": "03_USDA_169383",
+    "name_bn": "ক্যাপসিকাম, হলুদ",
+    "name_en": "Peppers, sweet, yellow, raw",
+    "roman": "",
+    "category": "Vegetables and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=03_USDA_169383"
+  },
+  {
+    "code": "03_USDA_169251",
+    "name_bn": "বাটন মাশরুম, কাঁচা",
+    "name_en": "Mushrooms, white, raw",
+    "roman": "",
+    "category": "Vegetables and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=03_USDA_169251"
+  },
+  {
+    "code": "03_USDA_168580",
+    "name_bn": "অয়েস্টার মাশরুম, কাঁচা",
+    "name_en": "Mushrooms, oyster, raw",
+    "roman": "",
+    "category": "Vegetables and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=03_USDA_168580"
+  },
+  {
+    "code": "03_USDA_169242",
+    "name_bn": "শিটাকে মাশরুম, কাঁচা",
+    "name_en": "Mushrooms, shiitake, raw",
+    "roman": "",
+    "category": "Vegetables and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=03_USDA_169242"
+  },
+  {
+    "code": "03_USDA_169255",
+    "name_bn": "পোর্টাবেলা মাশরুম, কাঁচা",
+    "name_en": "Mushrooms, portabella, raw",
+    "roman": "",
+    "category": "Vegetables and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=03_USDA_169255"
+  },
+  {
+    "code": "03_USDA_169291",
+    "name_bn": "জুকিনি, খোসাসহ কাঁচা",
+    "name_en": "Squash, summer, zucchini, includes skin, raw",
+    "roman": "",
+    "category": "Vegetables and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=03_USDA_169291"
+  },
+  {
+    "code": "03_USDA_168389",
+    "name_bn": "অ্যাসপারাগাস, কাঁচা",
+    "name_en": "Asparagus, raw",
+    "roman": "",
+    "category": "Vegetables and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=03_USDA_168389"
+  },
+  {
+    "code": "03_USDA_169988",
+    "name_bn": "সেলারি, কাঁচা",
+    "name_en": "Celery, raw",
+    "roman": "",
+    "category": "Vegetables and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=03_USDA_169988"
+  },
+  {
+    "code": "03_USDA_169246",
+    "name_bn": "লিক, কাঁচা",
+    "name_en": "Leeks, (bulb and lower leaf-portion), raw",
+    "roman": "",
+    "category": "Vegetables and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=03_USDA_169246"
+  },
+  {
+    "code": "03_USDA_169977",
+    "name_bn": "লাল বাঁধাকপি, কাঁচা",
+    "name_en": "Cabbage, red, raw",
+    "roman": "",
+    "category": "Vegetables and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=03_USDA_169977"
+  },
+  {
+    "code": "03_USDA_170383",
+    "name_bn": "ব্রাসেলস স্প্রাউট, কাঁচা",
+    "name_en": "Brussels sprouts, raw",
+    "roman": "",
+    "category": "Vegetables and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=03_USDA_170383"
+  },
+  {
+    "code": "03_USDA_169094",
+    "name_bn": "কালো জলপাই, ক্যানজাত",
+    "name_en": "Olives, ripe, canned (small-extra large)",
+    "roman": "",
+    "category": "Vegetables and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=03_USDA_169094"
+  },
+  {
+    "code": "04_USDA_168421",
+    "name_bn": "কেল, কাঁচা",
+    "name_en": "Kale, raw",
+    "roman": "",
+    "category": "Leafy vegetables",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=04_USDA_168421"
+  },
+  {
+    "code": "04_USDA_169249",
+    "name_bn": "লেটুস, সবুজ পাতা",
+    "name_en": "Lettuce, green leaf, raw",
+    "roman": "",
+    "category": "Leafy vegetables",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=04_USDA_169249"
+  },
+  {
+    "code": "04_USDA_169247",
+    "name_bn": "রোমেইন লেটুস",
+    "name_en": "Lettuce, cos or romaine, raw",
+    "roman": "",
+    "category": "Leafy vegetables",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=04_USDA_169247"
+  },
+  {
+    "code": "04_USDA_169248",
+    "name_bn": "আইসবার্গ লেটুস",
+    "name_en": "Lettuce, iceberg (includes crisphead types), raw",
+    "roman": "",
+    "category": "Leafy vegetables",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=04_USDA_169248"
+  },
+  {
+    "code": "04_USDA_170390",
+    "name_bn": "বক চয়, কাঁচা",
+    "name_en": "Cabbage, chinese (pak-choi), raw",
+    "roman": "",
+    "category": "Leafy vegetables",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=04_USDA_170390"
+  },
+  {
+    "code": "04_USDA_169387",
+    "name_bn": "আরুগুলা, কাঁচা",
+    "name_en": "Arugula, raw",
+    "roman": "",
+    "category": "Leafy vegetables",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=04_USDA_169387"
+  },
+  {
+    "code": "05_USDA_169985",
+    "name_bn": "কাসাভা মূল, কাঁচা (খাওয়ার আগে নিরাপদ প্রক্রিয়াকরণ প্রয়োজন)",
+    "name_en": "Cassava, raw",
+    "roman": "",
+    "category": "Starchy roots, tubers and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=05_USDA_169985"
+  },
+  {
+    "code": "05_USDA_170073",
+    "name_bn": "শাঁখ আলু, কাঁচা",
+    "name_en": "Yambean (jicama), raw",
+    "roman": "",
+    "category": "Starchy roots, tubers and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=05_USDA_170073"
+  },
+  {
+    "code": "06_USDA_170567",
+    "name_bn": "কাঠবাদাম, সাধারণ",
+    "name_en": "Nuts, almonds",
+    "roman": "",
+    "category": "Nuts, seeds and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=06_USDA_170567"
+  },
+  {
+    "code": "06_USDA_170158",
+    "name_bn": "কাঠবাদাম, শুকনা ভাজা, লবণ ছাড়া",
+    "name_en": "Nuts, almonds, dry roasted, without salt added",
+    "roman": "",
+    "category": "Nuts, seeds and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=06_USDA_170158"
+  },
+  {
+    "code": "06_USDA_168588",
+    "name_bn": "আমন্ড বাটার, লবণ ছাড়া",
+    "name_en": "Nuts, almond butter, plain, without salt added",
+    "roman": "",
+    "category": "Nuts, seeds and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=06_USDA_168588"
+  },
+  {
+    "code": "06_USDA_170554",
+    "name_bn": "চিয়া বীজ, শুকনা",
+    "name_en": "Seeds, chia seeds, dried",
+    "roman": "",
+    "category": "Nuts, seeds and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=06_USDA_170554"
+  },
+  {
+    "code": "06_USDA_170148",
+    "name_bn": "হেম্প বীজ, খোসা ছাড়ানো",
+    "name_en": "Seeds, hemp seed, hulled",
+    "roman": "",
+    "category": "Nuts, seeds and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=06_USDA_170148"
+  },
+  {
+    "code": "06_USDA_170581",
+    "name_bn": "হ্যাজেলনাট",
+    "name_en": "Nuts, hazelnuts or filberts",
+    "roman": "",
+    "category": "Nuts, seeds and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=06_USDA_170581"
+  },
+  {
+    "code": "06_USDA_170182",
+    "name_bn": "পেকান বাদাম",
+    "name_en": "Nuts, pecans",
+    "roman": "",
+    "category": "Nuts, seeds and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=06_USDA_170182"
+  },
+  {
+    "code": "06_USDA_170178",
+    "name_bn": "ম্যাকাডেমিয়া বাদাম, কাঁচা",
+    "name_en": "Nuts, macadamia nuts, raw",
+    "roman": "",
+    "category": "Nuts, seeds and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=06_USDA_170178"
+  },
+  {
+    "code": "06_USDA_170569",
+    "name_bn": "ব্রাজিল নাট, শুকনা",
+    "name_en": "Nuts, brazilnuts, dried, unblanched",
+    "roman": "",
+    "category": "Nuts, seeds and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=06_USDA_170569"
+  },
+  {
+    "code": "06_USDA_172470",
+    "name_bn": "পিনাট বাটার, স্মুথ, লবণ ছাড়া",
+    "name_en": "Peanut butter, smooth style, without salt",
+    "roman": "",
+    "category": "Nuts, seeds and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=06_USDA_172470"
+  },
+  {
+    "code": "06_USDA_170189",
+    "name_bn": "তাহিনি, ভাজা তিল",
+    "name_en": "Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)",
+    "roman": "",
+    "category": "Nuts, seeds and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=06_USDA_170189"
+  },
+  {
+    "code": "07_USDA_172232",
+    "name_bn": "বেসিল পাতা, তাজা",
+    "name_en": "Basil, fresh",
+    "roman": "",
+    "category": "Spices, condiments and herbs",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=07_USDA_172232"
+  },
+  {
+    "code": "07_USDA_170416",
+    "name_bn": "পার্সলে পাতা, তাজা",
+    "name_en": "Parsley, fresh",
+    "roman": "",
+    "category": "Spices, condiments and herbs",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=07_USDA_170416"
+  },
+  {
+    "code": "07_USDA_171328",
+    "name_bn": "ওরেগানো, শুকনা",
+    "name_en": "Spices, oregano, dried",
+    "roman": "",
+    "category": "Spices, condiments and herbs",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=07_USDA_171328"
+  },
+  {
+    "code": "07_USDA_170938",
+    "name_bn": "থাইম, শুকনা",
+    "name_en": "Spices, thyme, dried",
+    "roman": "",
+    "category": "Spices, condiments and herbs",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=07_USDA_170938"
+  },
+  {
+    "code": "07_USDA_171333",
+    "name_bn": "রোজমেরি, শুকনা",
+    "name_en": "Spices, rosemary, dried",
+    "roman": "",
+    "category": "Spices, condiments and herbs",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=07_USDA_171333"
+  },
+  {
+    "code": "08_USDA_171705",
+    "name_bn": "অ্যাভোকাডো, কাঁচা",
+    "name_en": "Avocados, raw, all commercial varieties",
+    "roman": "",
+    "category": "Fruits",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=08_USDA_171705"
+  },
+  {
+    "code": "08_USDA_168153",
+    "name_bn": "কিউই, সবুজ",
+    "name_en": "Kiwifruit, green, raw",
+    "roman": "",
+    "category": "Fruits",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=08_USDA_168153"
+  },
+  {
+    "code": "08_USDA_167762",
+    "name_bn": "স্ট্রবেরি, কাঁচা",
+    "name_en": "Strawberries, raw",
+    "roman": "",
+    "category": "Fruits",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=08_USDA_167762"
+  },
+  {
+    "code": "08_USDA_171711",
+    "name_bn": "ব্লুবেরি, কাঁচা",
+    "name_en": "Blueberries, raw",
+    "roman": "",
+    "category": "Fruits",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=08_USDA_171711"
+  },
+  {
+    "code": "08_USDA_167755",
+    "name_bn": "রাস্পবেরি, কাঁচা",
+    "name_en": "Raspberries, raw",
+    "roman": "",
+    "category": "Fruits",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=08_USDA_167755"
+  },
+  {
+    "code": "08_USDA_173946",
+    "name_bn": "ব্ল্যাকবেরি, কাঁচা",
+    "name_en": "Blackberries, raw",
+    "roman": "",
+    "category": "Fruits",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=08_USDA_173946"
+  },
+  {
+    "code": "08_USDA_171719",
+    "name_bn": "চেরি, মিষ্টি",
+    "name_en": "Cherries, sweet, raw",
+    "roman": "",
+    "category": "Fruits",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=08_USDA_171719"
+  },
+  {
+    "code": "08_USDA_169118",
+    "name_bn": "নাশপাতি, সাধারণ",
+    "name_en": "Pears, raw",
+    "roman": "",
+    "category": "Fruits",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=08_USDA_169118"
+  },
+  {
+    "code": "08_USDA_169928",
+    "name_bn": "পিচ, কাঁচা",
+    "name_en": "Peaches, yellow, raw",
+    "roman": "",
+    "category": "Fruits",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=08_USDA_169928"
+  },
+  {
+    "code": "08_USDA_169949",
+    "name_bn": "প্লাম, কাঁচা",
+    "name_en": "Plums, raw",
+    "roman": "",
+    "category": "Fruits",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=08_USDA_169949"
+  },
+  {
+    "code": "08_USDA_171697",
+    "name_bn": "এপ্রিকট, কাঁচা",
+    "name_en": "Apricots, raw",
+    "roman": "",
+    "category": "Fruits",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=08_USDA_171697"
+  },
+  {
+    "code": "08_USDA_173941",
+    "name_bn": "শুকনা এপ্রিকট",
+    "name_en": "Apricots, dried, sulfured, uncooked",
+    "roman": "",
+    "category": "Fruits",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=08_USDA_173941"
+  },
+  {
+    "code": "08_USDA_168162",
+    "name_bn": "প্রুন, শুকনা",
+    "name_en": "Plums, dried (prunes), uncooked",
+    "roman": "",
+    "category": "Fruits",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=08_USDA_168162"
+  },
+  {
+    "code": "08_USDA_174665",
+    "name_bn": "ডুমুর, শুকনা",
+    "name_en": "Figs, dried, uncooked",
+    "roman": "",
+    "category": "Fruits",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=08_USDA_174665"
+  },
+  {
+    "code": "08_USDA_174673",
+    "name_bn": "গ্রেপফ্রুট, গোলাপি/লাল",
+    "name_en": "Grapefruit, raw, pink and red, all areas",
+    "roman": "",
+    "category": "Fruits",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=08_USDA_174673"
+  },
+  {
+    "code": "08_USDA_169105",
+    "name_bn": "ম্যান্ডারিন, কাঁচা",
+    "name_en": "Tangerines, (mandarin oranges), raw",
+    "roman": "",
+    "category": "Fruits",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=08_USDA_169105"
+  },
+  {
+    "code": "08_USDA_169108",
+    "name_bn": "প্যাশন ফ্রুট, বেগুনি",
+    "name_en": "Passion-fruit, (granadilla), purple, raw",
+    "roman": "",
+    "category": "Fruits",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=08_USDA_169108"
+  },
+  {
+    "code": "08_USDA_167759",
+    "name_bn": "সফেদা, কাঁচা",
+    "name_en": "Sapodilla, raw",
+    "roman": "",
+    "category": "Fruits",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=08_USDA_167759"
+  },
+  {
+    "code": "09_USDA_175167",
+    "name_bn": "আটলান্টিক সালমন, চাষকৃত, কাঁচা",
+    "name_en": "Fish, salmon, Atlantic, farmed, raw",
+    "roman": "",
+    "category": "Fish, shellfish and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=09_USDA_175167"
+  },
+  {
+    "code": "09_USDA_175168",
+    "name_bn": "আটলান্টিক সালমন, চাষকৃত, শুকনা তাপে রান্না",
+    "name_en": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+    "roman": "",
+    "category": "Fish, shellfish and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=09_USDA_175168"
+  },
+  {
+    "code": "09_USDA_175139",
+    "name_bn": "সার্ডিন, তেলে ক্যানজাত, হাড়সহ",
+    "name_en": "Fish, sardine, Atlantic, canned in oil, drained solids with bone",
+    "roman": "",
+    "category": "Fish, shellfish and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=09_USDA_175139"
+  },
+  {
+    "code": "09_USDA_171955",
+    "name_bn": "আটলান্টিক কড, কাঁচা",
+    "name_en": "Fish, cod, Atlantic, raw",
+    "roman": "",
+    "category": "Fish, shellfish and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=09_USDA_171955"
+  },
+  {
+    "code": "09_USDA_173717",
+    "name_bn": "রেইনবো ট্রাউট, চাষকৃত, কাঁচা",
+    "name_en": "Fish, trout, rainbow, farmed, raw",
+    "roman": "",
+    "category": "Fish, shellfish and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=09_USDA_173717"
+  },
+  {
+    "code": "09_USDA_174204",
+    "name_bn": "ব্লু ক্র্যাব, কাঁচা",
+    "name_en": "Crustaceans, crab, blue, raw",
+    "roman": "",
+    "category": "Fish, shellfish and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=09_USDA_174204"
+  },
+  {
+    "code": "09_USDA_174223",
+    "name_bn": "স্কুইড, মিশ্র প্রজাতি, কাঁচা",
+    "name_en": "Mollusks, squid, mixed species, raw",
+    "roman": "",
+    "category": "Fish, shellfish and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=09_USDA_174223"
+  },
+  {
+    "code": "09_USDA_174208",
+    "name_bn": "নর্দার্ন লবস্টার, কাঁচা",
+    "name_en": "Crustaceans, lobster, northern, raw",
+    "roman": "",
+    "category": "Fish, shellfish and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=09_USDA_174208"
+  },
+  {
+    "code": "09_USDA_171978",
+    "name_bn": "ইস্টার্ন অয়েস্টার, কাঁচা",
+    "name_en": "Mollusks, oyster, eastern, wild, raw",
+    "roman": "",
+    "category": "Fish, shellfish and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=09_USDA_171978"
+  },
+  {
+    "code": "10_USDA_171477",
+    "name_bn": "চিকেন ব্রেস্ট, মাংস, রোস্ট",
+    "name_en": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+    "roman": "",
+    "category": "Meat, poultry and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=10_USDA_171477"
+  },
+  {
+    "code": "10_USDA_172388",
+    "name_bn": "চিকেন থাই, মাংস, রোস্ট",
+    "name_en": "Chicken, broilers or fryers, thigh, meat only, cooked, roasted",
+    "roman": "",
+    "category": "Meat, poultry and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=10_USDA_172388"
+  },
+  {
+    "code": "10_USDA_171496",
+    "name_bn": "টার্কি ব্রেস্ট, মাংস, রোস্ট",
+    "name_en": "Turkey, whole, breast, meat only, cooked, roasted",
+    "roman": "",
+    "category": "Meat, poultry and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=10_USDA_171496"
+  },
+  {
+    "code": "10_USDA_172419",
+    "name_bn": "কোয়েল মাংস, কাঁচা",
+    "name_en": "Quail, meat only, raw",
+    "roman": "",
+    "category": "Meat, poultry and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=10_USDA_172419"
+  },
+  {
+    "code": "11_USDA_172183",
+    "name_bn": "ডিমের সাদা অংশ, কাঁচা",
+    "name_en": "Egg, white, raw, fresh",
+    "roman": "",
+    "category": "Eggs and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=11_USDA_172183"
+  },
+  {
+    "code": "11_USDA_172191",
+    "name_bn": "কোয়েলের ডিম, কাঁচা",
+    "name_en": "Egg, quail, whole, fresh, raw",
+    "roman": "",
+    "category": "Eggs and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=11_USDA_172191"
+  },
+  {
+    "code": "12_USDA_171284",
+    "name_bn": "টক দই, চিনি ছাড়া, পূর্ণ চর্বি",
+    "name_en": "Yogurt, plain, whole milk",
+    "roman": "",
+    "category": "Milk and its products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=12_USDA_171284"
+  },
+  {
+    "code": "12_USDA_171304",
+    "name_bn": "গ্রিক ইয়োগার্ট, প্লেইন, পূর্ণ চর্বি",
+    "name_en": "Yogurt, Greek, plain, whole milk",
+    "roman": "",
+    "category": "Milk and its products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=12_USDA_171304"
+  },
+  {
+    "code": "12_USDA_170845",
+    "name_bn": "মোজারেলা চিজ, পূর্ণ দুধ",
+    "name_en": "Cheese, mozzarella, whole milk",
+    "roman": "",
+    "category": "Milk and its products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=12_USDA_170845"
+  },
+  {
+    "code": "12_USDA_170848",
+    "name_bn": "পারমেজান চিজ, হার্ড",
+    "name_en": "Cheese, parmesan, hard",
+    "roman": "",
+    "category": "Milk and its products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=12_USDA_170848"
+  },
+  {
+    "code": "12_USDA_173420",
+    "name_bn": "ফেটা চিজ",
+    "name_en": "Cheese, feta",
+    "roman": "",
+    "category": "Milk and its products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=12_USDA_173420"
+  },
+  {
+    "code": "12_USDA_173418",
+    "name_bn": "ক্রিম চিজ",
+    "name_en": "Cheese, cream",
+    "roman": "",
+    "category": "Milk and its products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=12_USDA_173418"
+  },
+  {
+    "code": "12_USDA_170851",
+    "name_bn": "রিকোটা চিজ, পূর্ণ দুধ",
+    "name_en": "Cheese, ricotta, whole milk",
+    "roman": "",
+    "category": "Milk and its products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=12_USDA_170851"
+  },
+  {
+    "code": "13_USDA_173430",
+    "name_bn": "মাখন, লবণ ছাড়া",
+    "name_en": "Butter, without salt",
+    "roman": "",
+    "category": "Fat and oils",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=13_USDA_173430"
+  },
+  {
+    "code": "13_USDA_171413",
+    "name_bn": "অলিভ অয়েল",
+    "name_en": "Oil, olive, salad or cooking",
+    "roman": "",
+    "category": "Fat and oils",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=13_USDA_171413"
+  },
+  {
+    "code": "13_USDA_172336",
+    "name_bn": "ক্যানোলা তেল",
+    "name_en": "Oil, canola",
+    "roman": "",
+    "category": "Fat and oils",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=13_USDA_172336"
+  },
+  {
+    "code": "13_USDA_171017",
+    "name_bn": "সূর্যমুখী তেল",
+    "name_en": "Oil, sunflower, linoleic (less than 60%)",
+    "roman": "",
+    "category": "Fat and oils",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=13_USDA_171017"
+  },
+  {
+    "code": "13_USDA_171013",
+    "name_bn": "রাইস ব্র্যান তেল",
+    "name_en": "Oil, rice bran",
+    "roman": "",
+    "category": "Fat and oils",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=13_USDA_171013"
+  },
+  {
+    "code": "13_USDA_171412",
+    "name_bn": "নারিকেল তেল",
+    "name_en": "Oil, coconut",
+    "roman": "",
+    "category": "Fat and oils",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=13_USDA_171412"
+  },
+  {
+    "code": "13_USDA_173573",
+    "name_bn": "অ্যাভোকাডো তেল",
+    "name_en": "Oil, avocado",
+    "roman": "",
+    "category": "Fat and oils",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=13_USDA_173573"
+  },
+  {
+    "code": "13_USDA_171029",
+    "name_bn": "ভুট্টার তেল",
+    "name_en": "Oil, corn, industrial and retail, all purpose salad or cooking",
+    "roman": "",
+    "category": "Fat and oils",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=13_USDA_171029"
+  },
+  {
+    "code": "14_USDA_174832",
+    "name_bn": "আমন্ড মিল্ক, চিনি ছাড়া",
+    "name_en": "Beverages, almond milk, unsweetened, shelf stable",
+    "roman": "",
+    "category": "Beverages",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=14_USDA_174832"
+  },
+  {
+    "code": "14_USDA_171890",
+    "name_bn": "ব্ল্যাক কফি, পানিতে তৈরি",
+    "name_en": "Beverages, coffee, brewed, prepared with tap water",
+    "roman": "",
+    "category": "Beverages",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=14_USDA_171890"
+  },
+  {
+    "code": "14_USDA_173227",
+    "name_bn": "চিনি ছাড়া চা",
+    "name_en": "Beverages, tea, black, brewed, prepared with tap water",
+    "roman": "",
+    "category": "Beverages",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=14_USDA_173227"
+  },
+  {
+    "code": "14_USDA_171917",
+    "name_bn": "গ্রিন টি, চিনি ছাড়া",
+    "name_en": "Beverages, tea, green, brewed, regular",
+    "roman": "",
+    "category": "Beverages",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=14_USDA_171917"
+  },
+  {
+    "code": "15_USDA_169593",
+    "name_bn": "কোকো পাউডার, চিনি ছাড়া",
+    "name_en": "Cocoa, dry powder, unsweetened",
+    "roman": "",
+    "category": "Miscellaneous",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=15_USDA_169593"
+  },
+  {
+    "code": "15_USDA_170273",
+    "name_bn": "ডার্ক চকলেট, ৭০–৮৫% কোকো",
+    "name_en": "Chocolate, dark, 70-85% cacao solids",
+    "roman": "",
+    "category": "Miscellaneous",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=15_USDA_170273"
+  },
+  {
+    "code": "15_USDA_172241",
+    "name_bn": "বালসামিক ভিনেগার",
+    "name_en": "Vinegar, balsamic",
+    "roman": "",
+    "category": "Miscellaneous",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=15_USDA_172241"
+  },
+  {
+    "code": "15_USDA_173469",
+    "name_bn": "আপেল সিডার ভিনেগার",
+    "name_en": "Vinegar, cider",
+    "roman": "",
+    "category": "Miscellaneous",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=15_USDA_173469"
+  },
+  {
+    "code": "15_USDA_174277",
+    "name_bn": "সয়া সস, সয়া ও গম",
+    "name_en": "Soy sauce made from soy and wheat (shoyu)",
+    "roman": "",
+    "category": "Miscellaneous",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=15_USDA_174277"
+  },
+  {
+    "code": "15_USDA_174531",
+    "name_bn": "ফিশ সস",
+    "name_en": "Sauce, fish, ready-to-serve",
+    "roman": "",
+    "category": "Miscellaneous",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=15_USDA_174531"
+  },
+  {
+    "code": "15_USDA_172234",
+    "name_bn": "মাস্টার্ড সস, ইয়েলো",
+    "name_en": "Mustard, prepared, yellow",
+    "roman": "",
+    "category": "Miscellaneous",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=15_USDA_172234"
+  },
+  {
+    "code": "01_USDA_170682",
+    "name_bn": "রাজগিরা বা অ্যামারান্থ দানা, শুকনা",
+    "name_en": "Amaranth grain, uncooked",
+    "roman": "",
+    "category": "Cereals and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=01_USDA_170682"
+  },
+  {
+    "code": "01_USDA_170683",
+    "name_bn": "অ্যামারান্থ দানা, সিদ্ধ",
+    "name_en": "Amaranth grain, cooked",
+    "roman": "",
+    "category": "Cereals and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=01_USDA_170683"
+  },
+  {
+    "code": "03_USDA_169250",
+    "name_bn": "পদ্মমূল, কাঁচা",
+    "name_en": "Lotus root, raw",
+    "roman": "",
+    "category": "Vegetables and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=03_USDA_169250"
+  },
+  {
+    "code": "03_USDA_168424",
+    "name_bn": "ওলকপি, কাঁচা",
+    "name_en": "Kohlrabi, raw",
+    "roman": "",
+    "category": "Vegetables and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=03_USDA_168424"
+  },
+  {
+    "code": "03_USDA_168409",
+    "name_bn": "শসা, খোসাসহ কাঁচা",
+    "name_en": "Cucumber, with peel, raw",
+    "roman": "",
+    "category": "Vegetables and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=03_USDA_168409"
+  },
+  {
+    "code": "03_USDA_169141",
+    "name_bn": "সাধারণ গ্রিন বিনস, সিদ্ধ",
+    "name_en": "Beans, snap, green, cooked, boiled, drained, without salt",
+    "roman": "",
+    "category": "Vegetables and their products",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=03_USDA_169141"
+  },
+  {
+    "code": "07_USDA_170924",
+    "name_bn": "কারি পাউডার",
+    "name_en": "Spices, curry powder",
+    "roman": "",
+    "category": "Spices, condiments and herbs",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=07_USDA_170924"
+  },
+  {
+    "code": "07_USDA_170926",
+    "name_bn": "শুকনা আদার গুঁড়া",
+    "name_en": "Spices, ginger, ground",
+    "roman": "",
+    "category": "Spices, condiments and herbs",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=07_USDA_170926"
+  },
+  {
+    "code": "07_USDA_171325",
+    "name_bn": "রসুনের গুঁড়া",
+    "name_en": "Spices, garlic powder",
+    "roman": "",
+    "category": "Spices, condiments and herbs",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=07_USDA_171325"
+  },
+  {
+    "code": "08_USDA_169092",
+    "name_bn": "ক্যান্টালুপ, কাঁচা",
+    "name_en": "Melons, cantaloupe, raw",
+    "roman": "",
+    "category": "Fruits",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=08_USDA_169092"
+  },
+  {
+    "code": "08_USDA_169913",
+    "name_bn": "তুঁত ফল, কাঁচা",
+    "name_en": "Mulberries, raw",
+    "roman": "",
+    "category": "Fruits",
+    "source_id": "USDA_SR_2018",
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/?food=08_USDA_169913"
   }
 ]

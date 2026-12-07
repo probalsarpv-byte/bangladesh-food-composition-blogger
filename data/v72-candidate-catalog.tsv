@@ -1,0 +1,179 @@
+key	category	name_bn	description	ifct_priority	market_note
+oats_dry	01	ওটস, শুকনা	Cereals, oats, regular and quick, not fortified, dry	no	listed_BD
+oats_cooked	01	ওটস, পানিতে সিদ্ধ	Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt	no	preparation_variant
+quinoa_raw	01	কুইনোয়া, শুকনা	Quinoa, uncooked	no	listed_BD
+quinoa_cooked	01	কুইনোয়া, সিদ্ধ	Quinoa, cooked	no	preparation_variant
+ragi	01	রাগি বা ফিঙ্গার মিলেট, শুকনা	Millet, finger, raw	yes	candidate
+buckwheat	01	বাকহুইট, শুকনা	Buckwheat	no	candidate
+buckwheat_cooked	01	বাকহুইট, ভাজা দানা সিদ্ধ	Buckwheat groats, roasted, cooked	no	candidate
+barley_pearl	01	পার্ল বার্লি, শুকনা	Barley, pearled, raw	no	candidate
+barley_cooked	01	পার্ল বার্লি, সিদ্ধ	Barley, pearled, cooked	no	preparation_variant
+pasta_dry	01	পাস্তা, শুকনা (এনরিচড)	Pasta, dry, enriched	no	listed_BD
+pasta_cooked	01	পাস্তা, সিদ্ধ, লবণ ছাড়া (এনরিচড)	Pasta, cooked, enriched, without added salt	no	preparation_variant
+spaghetti_whole	01	হোল-হুইট স্প্যাগেটি, সিদ্ধ	Spaghetti, whole-wheat, cooked	no	candidate
+bread_whole	01	হোল-হুইট পাউরুটি	Bread, whole-wheat, commercially prepared	no	candidate
+cornflakes	01	কর্নফ্লেক্স, সাধারণ	Cereals ready-to-eat, corn flakes, plain, single brand	no	candidate
+couscous	01	কুসকুস, শুকনা	Couscous, dry	no	candidate
+couscous_cooked	01	কুসকুস, সিদ্ধ	Couscous, cooked	no	preparation_variant
+bulgur	01	বুলগার, শুকনা	Bulgur, dry	no	candidate
+bulgur_cooked	01	বুলগার, সিদ্ধ	Bulgur, cooked	no	preparation_variant
+rice_noodles	01	রাইস নুডলস, শুকনা	Rice noodles, dry	no	candidate
+rice_noodles_cooked	01	রাইস নুডলস, সিদ্ধ	Rice noodles, cooked	no	preparation_variant
+besan	01	বেসন, ছোলার ময়দা	Chickpea flour (besan)	yes	candidate
+rye	01	রাই, দানা	Rye grain	no	candidate
+rye_bread	01	রাই ব্রেড	Bread, rye	no	candidate
+bajra_flour	01	বাজরার আটা		yes	candidate
+ragi_flour	01	রাগির আটা		yes	candidate
+makki_atta	01	মাক্কি আটা		yes	candidate
+kidney_raw	02	রাজমা, শুকনা	Beans, kidney, red, mature seeds, raw	yes	candidate
+kidney_cooked	02	রাজমা, সিদ্ধ, লবণ ছাড়া	Beans, kidney, red, mature seeds, cooked, boiled, without salt	no	preparation_variant
+blackbeans_raw	02	ব্ল্যাক বিনস, শুকনা	Beans, black, mature seeds, raw	no	candidate
+blackbeans_cooked	02	ব্ল্যাক বিনস, সিদ্ধ	Beans, black, mature seeds, cooked, boiled, without salt	no	preparation_variant
+whitebeans	02	সাদা বিনস, সিদ্ধ	Beans, white, mature seeds, cooked, boiled, without salt	no	candidate
+cowpea_dry	02	বরবটির শুকনা বীজ	Cowpeas, common (blackeyes, crowder, southern), mature seeds, raw	yes	candidate
+cowpea_cooked	02	বরবটির শুকনা বীজ, সিদ্ধ	Cowpeas, common (blackeyes, crowder, southern), mature seeds, cooked, boiled, without salt	no	preparation_variant
+pinto	02	পিন্টো বিনস, সিদ্ধ	Beans, pinto, mature seeds, cooked, boiled, without salt	no	candidate
+edamame	02	এডামামে, প্রস্তুত	Edamame, frozen, prepared	no	candidate
+tofu_firm	02	টোফু, ফার্ম, ক্যালসিয়াম সালফেট	Tofu, raw, firm, prepared with calcium sulfate	no	listed_BD
+tofu_regular	02	টোফু, রেগুলার, ক্যালসিয়াম সালফেট	Tofu, raw, regular, prepared with calcium sulfate	no	listed_BD
+tempeh	02	টেম্পে, কাঁচা	Tempeh	no	candidate
+soy_cooked	02	সয়াবিন, সিদ্ধ	Soybeans, mature seeds, cooked, boiled, without salt	no	preparation_variant
+hummus	02	হুমাস, বাণিজ্যিক	Hummus, commercial	no	candidate
+urad_whole	02	গোটা মাষকলাই, শুকনা		yes	candidate
+moth_bean	02	মট বিন, শুকনা	Mothbeans, mature seeds, raw	yes	candidate
+broccoli	03	ব্রকলি, কাঁচা	Broccoli, raw	yes	candidate
+broccoli_cooked	03	ব্রকলি, সিদ্ধ	Broccoli, cooked, boiled, drained, without salt	no	preparation_variant
+capsicum_green	03	ক্যাপসিকাম, সবুজ	Peppers, sweet, green, raw	yes	candidate
+capsicum_red	03	ক্যাপসিকাম, লাল	Peppers, sweet, red, raw	yes	candidate
+capsicum_yellow	03	ক্যাপসিকাম, হলুদ	Peppers, sweet, yellow, raw	yes	candidate
+mushroom_white	03	বাটন মাশরুম, কাঁচা	Mushrooms, white, raw	yes	candidate
+mushroom_oyster	03	অয়েস্টার মাশরুম, কাঁচা	Mushrooms, oyster, raw	yes	candidate
+mushroom_shiitake	03	শিটাকে মাশরুম, কাঁচা	Mushrooms, shiitake, raw	no	candidate
+mushroom_portabella	03	পোর্টাবেলা মাশরুম, কাঁচা	Mushrooms, portabella, raw	no	candidate
+zucchini	03	জুকিনি, খোসাসহ কাঁচা	Squash, summer, zucchini, includes skin, raw	no	candidate
+asparagus	03	অ্যাসপারাগাস, কাঁচা	Asparagus, raw	no	candidate
+celery	03	সেলারি, কাঁচা	Celery, raw	no	candidate
+leek	03	লিক, কাঁচা	Leeks, (bulb and lower leaf-portion), raw	no	candidate
+babycorn	03	বেবি কর্ন		yes	candidate
+redcabbage	03	লাল বাঁধাকপি, কাঁচা	Cabbage, red, raw	no	candidate
+brussels	03	ব্রাসেলস স্প্রাউট, কাঁচা	Brussels sprouts, raw	no	candidate
+olives	03	কালো জলপাই, ক্যানজাত	Olives, ripe, canned (small-extra large)	no	candidate
+kale	04	কেল, কাঁচা	Kale, raw	no	candidate
+lettuce	04	লেটুস, সবুজ পাতা	Lettuce, green leaf, raw	no	candidate
+romaine	04	রোমেইন লেটুস	Lettuce, cos or romaine, raw	no	candidate
+iceberg	04	আইসবার্গ লেটুস	Lettuce, iceberg (includes crisphead types), raw	no	candidate
+bokchoy	04	বক চয়, কাঁচা	Cabbage, chinese (pak-choi), raw	no	candidate
+arugula	04	আরুগুলা, কাঁচা	Arugula, raw	no	candidate
+cassava	05	কাসাভা মূল, কাঁচা (খাওয়ার আগে নিরাপদ প্রক্রিয়াকরণ প্রয়োজন)	Cassava, raw	yes	candidate
+jicama	05	শাঁখ আলু, কাঁচা	Yambean (jicama), raw	yes	candidate
+almonds	06	কাঠবাদাম, সাধারণ	Nuts, almonds	yes	listed_BD
+almond_roast	06	কাঠবাদাম, শুকনা ভাজা, লবণ ছাড়া	Nuts, almonds, dry roasted, without salt added	no	candidate
+almond_butter	06	আমন্ড বাটার, লবণ ছাড়া	Nuts, almond butter, plain, without salt added	no	candidate
+chia	06	চিয়া বীজ, শুকনা	Seeds, chia seeds, dried	no	listed_BD
+hemp	06	হেম্প বীজ, খোসা ছাড়ানো	Seeds, hemp seed, hulled	no	candidate
+hazelnut	06	হ্যাজেলনাট	Nuts, hazelnuts or filberts	no	candidate
+pecan	06	পেকান বাদাম	Nuts, pecans	no	candidate
+macadamia	06	ম্যাকাডেমিয়া বাদাম, কাঁচা	Nuts, macadamia nuts, raw	no	candidate
+brazilnut	06	ব্রাজিল নাট, শুকনা	Nuts, brazilnuts, dried, unblanched	no	candidate
+peanut_butter	06	পিনাট বাটার, স্মুথ, লবণ ছাড়া	Peanut butter, smooth style, without salt	no	candidate
+tahini	06	তাহিনি, ভাজা তিল	Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)	no	candidate
+makhana	06	মাখানা, শুকনা		yes	candidate
+basil_seed	06	তোকমা বীজ		yes	candidate
+basil	07	বেসিল পাতা, তাজা	Basil, fresh	no	candidate
+parsley	07	পার্সলে পাতা, তাজা	Parsley, fresh	no	candidate
+oregano	07	ওরেগানো, শুকনা	Spices, oregano, dried	no	candidate
+thyme	07	থাইম, শুকনা	Spices, thyme, dried	no	candidate
+rosemary	07	রোজমেরি, শুকনা	Spices, rosemary, dried	no	candidate
+star_anise	07	স্টার অ্যানিস		yes	candidate
+curry_leaves	07	কারি পাতা		yes	candidate
+avocado	08	অ্যাভোকাডো, কাঁচা	Avocados, raw, all commercial varieties	no	candidate
+kiwi	08	কিউই, সবুজ	Kiwifruit, green, raw	no	candidate
+strawberry	08	স্ট্রবেরি, কাঁচা	Strawberries, raw	no	candidate
+blueberry	08	ব্লুবেরি, কাঁচা	Blueberries, raw	no	candidate
+raspberry	08	রাস্পবেরি, কাঁচা	Raspberries, raw	no	candidate
+blackberry	08	ব্ল্যাকবেরি, কাঁচা	Blackberries, raw	no	candidate
+cherry	08	চেরি, মিষ্টি	Cherries, sweet, raw	no	candidate
+pear	08	নাশপাতি, সাধারণ	Pears, raw	no	candidate
+peach	08	পিচ, কাঁচা	Peaches, yellow, raw	no	candidate
+plum	08	প্লাম, কাঁচা	Plums, raw	no	candidate
+apricot	08	এপ্রিকট, কাঁচা	Apricots, raw	no	candidate
+apricot_dried	08	শুকনা এপ্রিকট	Apricots, dried, sulfured, uncooked	no	candidate
+prunes	08	প্রুন, শুকনা	Plums, dried (prunes), uncooked	no	candidate
+raisins	08	কিশমিশ, বীজ ছাড়া	Raisins, seedless	yes	candidate
+cranberry_dried	08	ক্র্যানবেরি, শুকনা, মিষ্টিযুক্ত	Cranberries, dried, sweetened	no	candidate
+fig_dried	08	ডুমুর, শুকনা	Figs, dried, uncooked	no	candidate
+grapefruit	08	গ্রেপফ্রুট, গোলাপি/লাল	Grapefruit, raw, pink and red, all areas	no	candidate
+mandarin	08	ম্যান্ডারিন, কাঁচা	Tangerines, (mandarin oranges), raw	no	candidate
+passionfruit	08	প্যাশন ফ্রুট, বেগুনি	Passion-fruit, (granadilla), purple, raw	no	candidate
+pitaya	08	ড্রাগন ফল		yes	candidate
+safeda	08	সফেদা, কাঁচা	Sapodilla, raw	yes	candidate
+salmon	09	আটলান্টিক সালমন, চাষকৃত, কাঁচা	Fish, salmon, Atlantic, farmed, raw	no	candidate
+salmon_cooked	09	আটলান্টিক সালমন, চাষকৃত, শুকনা তাপে রান্না	Fish, salmon, Atlantic, farmed, cooked, dry heat	no	preparation_variant
+sardine	09	সার্ডিন, তেলে ক্যানজাত, হাড়সহ	Fish, sardine, Atlantic, canned in oil, drained solids with bone	no	candidate
+tuna_canned	09	লাইট টুনা, পানিতে ক্যানজাত	Fish, tuna, light, canned in water, drained solids	no	candidate
+cod	09	আটলান্টিক কড, কাঁচা	Fish, cod, Atlantic, raw	no	candidate
+trout	09	রেইনবো ট্রাউট, চাষকৃত, কাঁচা	Fish, trout, rainbow, farmed, raw	no	candidate
+crab	09	ব্লু ক্র্যাব, কাঁচা	Crustaceans, crab, blue, raw	no	candidate
+squid	09	স্কুইড, মিশ্র প্রজাতি, কাঁচা	Mollusks, squid, mixed species, raw	no	candidate
+lobster	09	নর্দার্ন লবস্টার, কাঁচা	Crustaceans, lobster, northern, raw	no	candidate
+oyster	09	ইস্টার্ন অয়েস্টার, কাঁচা	Mollusks, oyster, eastern, wild, raw	no	candidate
+chicken_cooked	10	চিকেন ব্রেস্ট, মাংস, রোস্ট	Chicken, broilers or fryers, breast, meat only, cooked, roasted	no	preparation_variant
+chicken_thigh_cooked	10	চিকেন থাই, মাংস, রোস্ট	Chicken, broilers or fryers, thigh, meat only, cooked, roasted	no	preparation_variant
+turkey	10	টার্কি ব্রেস্ট, মাংস, রোস্ট	Turkey, whole, breast, meat only, cooked, roasted	no	candidate
+quail	10	কোয়েল মাংস, কাঁচা	Quail, meat only, raw	no	candidate
+eggwhite	11	ডিমের সাদা অংশ, কাঁচা	Egg, white, raw, fresh	no	preparation_variant
+quailegg	11	কোয়েলের ডিম, কাঁচা	Egg, quail, whole, fresh, raw	no	candidate
+yogurt_plain	12	টক দই, চিনি ছাড়া, পূর্ণ চর্বি	Yogurt, plain, whole milk	no	candidate
+greek_yogurt	12	গ্রিক ইয়োগার্ট, প্লেইন, চর্বিহীন	Yogurt, Greek, plain, nonfat	no	candidate
+greek_yogurt_whole	12	গ্রিক ইয়োগার্ট, প্লেইন, পূর্ণ চর্বি	Yogurt, Greek, plain, whole milk	no	candidate
+paneer	12	পনির, ভারতীয় ধরন		yes	candidate
+cheddar	12	চেডার চিজ	Cheese, cheddar	no	candidate
+mozzarella	12	মোজারেলা চিজ, পূর্ণ দুধ	Cheese, mozzarella, whole milk	no	candidate
+parmesan	12	পারমেজান চিজ, হার্ড	Cheese, parmesan, hard	no	candidate
+feta	12	ফেটা চিজ	Cheese, feta	no	candidate
+creamcheese	12	ক্রিম চিজ	Cheese, cream	no	candidate
+ricotta	12	রিকোটা চিজ, পূর্ণ দুধ	Cheese, ricotta, whole milk	no	candidate
+butter_unsalted	13	মাখন, লবণ ছাড়া	Butter, without salt	no	candidate
+oliveoil	13	অলিভ অয়েল	Oil, olive, salad or cooking	no	listed_BD
+canola	13	ক্যানোলা তেল	Oil, canola	no	candidate
+sunfloweroil	13	সূর্যমুখী তেল	Oil, sunflower, linoleic, (less than 60%)	no	candidate
+ricebranoil	13	রাইস ব্র্যান তেল	Oil, rice bran	no	candidate
+coconutoil	13	নারিকেল তেল	Oil, coconut	no	candidate
+avocadooil	13	অ্যাভোকাডো তেল	Oil, avocado	no	candidate
+corn_oil	13	ভুট্টার তেল	Oil, corn, industrial and retail, all purpose salad or cooking	no	candidate
+almond_milk	14	আমন্ড মিল্ক, চিনি ছাড়া	Beverages, almond milk, unsweetened, shelf stable	no	candidate
+oat_milk	14	ওট মিল্ক, চিনি ছাড়া		no	candidate
+coffee_black	14	ব্ল্যাক কফি, পানিতে তৈরি	Beverages, coffee, brewed, prepared with tap water	no	candidate
+tea_plain	14	চিনি ছাড়া চা	Beverages, tea, black, brewed, prepared with tap water	no	candidate
+green_tea	14	গ্রিন টি, চিনি ছাড়া	Beverages, tea, green, brewed, regular	no	candidate
+cocoa	15	কোকো পাউডার, চিনি ছাড়া	Cocoa, dry powder, unsweetened	no	candidate
+dark_chocolate	15	ডার্ক চকলেট, ৭০–৮৫% কোকো	Chocolate, dark, 70-85% cacao solids	no	candidate
+balsamic	15	বালসামিক ভিনেগার	Vinegar, balsamic	no	candidate
+apple_vinegar	15	আপেল সিডার ভিনেগার	Vinegar, cider	no	candidate
+soy_sauce	15	সয়া সস, সয়া ও গম	Soy sauce made from soy and wheat (shoyu)	no	candidate
+fish_sauce	15	ফিশ সস	Sauce, fish, ready-to-serve	no	candidate
+mustard_prepared	15	মাস্টার্ড সস, ইয়েলো	Mustard, prepared, yellow	no	candidate
+psyllium	15	ইসবগুলের ভুসি		yes	candidate
+amaranth_grain	01	রাজগিরা বা অ্যামারান্থ দানা, শুকনা	Amaranth grain, uncooked	yes	candidate
+amaranth_cooked	01	অ্যামারান্থ দানা, সিদ্ধ	Amaranth grain, cooked	no	preparation_variant
+little_millet	01	লিটল মিলেট, শুকনা		yes	candidate
+kodo_millet	01	কোদো মিলেট, শুকনা		yes	candidate
+barnyard_millet	01	বার্নইয়ার্ড মিলেট, শুকনা		yes	candidate
+horsegram	02	কুলথি ডাল, শুকনা		yes	candidate
+chana_roasted	02	ভাজা ছোলা, লবণ ছাড়া		yes	candidate
+banana_flower	03	মোচা বা কলার ফুল		yes	candidate
+banana_stem	03	কলার থোড়		yes	candidate
+jackfruit_green	03	এঁচোড় বা কাঁচা কাঁঠাল		yes	candidate
+lotus_stem	03	পদ্মমূল, কাঁচা	Lotus root, raw	yes	candidate
+knol_khol	03	ওলকপি, কাঁচা	Kohlrabi, raw	yes	candidate
+cucumber_skin	03	শসা, খোসাসহ কাঁচা	Cucumber, with peel, raw	yes	preparation_variant
+greenbeans_cooked	03	সাধারণ গ্রিন বিনস, সিদ্ধ	Beans, snap, green, cooked, boiled, drained, without salt	no	preparation_variant
+moringa_flower	03	সজনে ফুল		yes	candidate
+curry_powder	07	কারি পাউডার	Spices, curry powder	no	candidate
+ginger_dry	07	শুকনা আদার গুঁড়া	Spices, ginger, ground	yes	candidate
+garlic_powder	07	রসুনের গুঁড়া	Spices, garlic powder	no	candidate
+cantaloupe	08	ক্যান্টালুপ, কাঁচা	Melons, cantaloupe, raw	no	candidate
+kokum	08	কোকাম		yes	candidate
+mulberry	08	তুঁত ফল, কাঁচা	Mulberries, raw	yes	candidate
+seaweed_nori	04	নোরি সি-উইড		no	candidate
+paneer_lowfat	12	লো-ফ্যাট পনির		yes	candidate

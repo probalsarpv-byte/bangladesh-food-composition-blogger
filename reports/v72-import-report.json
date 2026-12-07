@@ -1,0 +1,361 @@
+{
+  "base_foods": 381,
+  "extended_foods": 144,
+  "usda_count": 144,
+  "ifct_count": 0,
+  "total_foods": 525,
+  "candidate_count": 178,
+  "pending_count": 34,
+  "pending": [
+    {
+      "key": "ragi",
+      "name_bn": "রাগি বা ফিঙ্গার মিলেট, শুকনা",
+      "requested": "Millet, finger, raw",
+      "reason": "no exact unique SR Legacy match",
+      "candidates": [
+        {
+          "fdc_id": "169702",
+          "description": "Millet, raw"
+        }
+      ]
+    },
+    {
+      "key": "spaghetti_whole",
+      "name_bn": "হোল-হুইট স্প্যাগেটি, সিদ্ধ",
+      "requested": "Spaghetti, whole-wheat, cooked",
+      "reason": "no exact unique SR Legacy match",
+      "candidates": [
+        {
+          "fdc_id": "168912",
+          "description": "Spaghetti, spinach, cooked"
+        }
+      ]
+    },
+    {
+      "key": "cornflakes",
+      "name_bn": "কর্নফ্লেক্স, সাধারণ",
+      "requested": "Cereals ready-to-eat, corn flakes, plain, single brand",
+      "reason": "no exact unique SR Legacy match",
+      "candidates": [
+        {
+          "fdc_id": "167725",
+          "description": "Cereals ready-to-eat, OAT BRAN FLAKES, HEALTH VALLEY"
+        },
+        {
+          "fdc_id": "173888",
+          "description": "Cereals ready-to-eat, POST Bran Flakes"
+        },
+        {
+          "fdc_id": "174648",
+          "description": "Cereals ready-to-eat, RALSTON Corn Flakes"
+        }
+      ]
+    },
+    {
+      "key": "bajra_flour",
+      "name_bn": "বাজরার আটা",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "ragi_flour",
+      "name_bn": "রাগির আটা",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "makki_atta",
+      "name_bn": "মাক্কি আটা",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "soy_cooked",
+      "name_bn": "সয়াবিন, সিদ্ধ",
+      "requested": "Soybeans, mature seeds, cooked, boiled, without salt",
+      "reason": "no exact unique SR Legacy match",
+      "candidates": [
+        {
+          "fdc_id": "174299",
+          "description": "Soybeans, mature seeds, cooked, boiled, with salt"
+        },
+        {
+          "fdc_id": "172426",
+          "description": "Mothbeans, mature seeds, cooked, boiled, without salt"
+        },
+        {
+          "fdc_id": "174271",
+          "description": "Soybeans, mature cooked, boiled, without salt"
+        }
+      ]
+    },
+    {
+      "key": "urad_whole",
+      "name_bn": "গোটা মাষকলাই, শুকনা",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "babycorn",
+      "name_bn": "বেবি কর্ন",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "makhana",
+      "name_bn": "মাখানা, শুকনা",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "basil_seed",
+      "name_bn": "তোকমা বীজ",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "star_anise",
+      "name_bn": "স্টার অ্যানিস",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "curry_leaves",
+      "name_bn": "কারি পাতা",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "raisins",
+      "name_bn": "কিশমিশ, বীজ ছাড়া",
+      "requested": "Raisins, seedless",
+      "reason": "no exact unique SR Legacy match",
+      "candidates": [
+        {
+          "fdc_id": "168166",
+          "description": "Raisins, seeded"
+        },
+        {
+          "fdc_id": "168164",
+          "description": "Raisins, golden, seedless"
+        },
+        {
+          "fdc_id": "167808",
+          "description": "Raspberries, puree, seedless"
+        }
+      ]
+    },
+    {
+      "key": "cranberry_dried",
+      "name_bn": "ক্র্যানবেরি, শুকনা, মিষ্টিযুক্ত",
+      "requested": "Cranberries, dried, sweetened",
+      "reason": "no exact unique SR Legacy match",
+      "candidates": [
+        {
+          "fdc_id": "168158",
+          "description": "Blueberries, dried, sweetened"
+        },
+        {
+          "fdc_id": "167757",
+          "description": "Raspberries, frozen, red, sweetened"
+        },
+        {
+          "fdc_id": "168117",
+          "description": "Cranberry juice, unsweetened"
+        }
+      ]
+    },
+    {
+      "key": "pitaya",
+      "name_bn": "ড্রাগন ফল",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "tuna_canned",
+      "name_bn": "লাইট টুনা, পানিতে ক্যানজাত",
+      "requested": "Fish, tuna, light, canned in water, drained solids",
+      "reason": "no exact unique SR Legacy match",
+      "candidates": [
+        {
+          "fdc_id": "175158",
+          "description": "Fish, tuna, white, canned in water, drained solids"
+        },
+        {
+          "fdc_id": "173708",
+          "description": "Fish, tuna, light, canned in oil, drained solids"
+        },
+        {
+          "fdc_id": "171986",
+          "description": "Fish, tuna, light, canned in water, without salt, drained solids"
+        }
+      ]
+    },
+    {
+      "key": "greek_yogurt",
+      "name_bn": "গ্রিক ইয়োগার্ট, প্লেইন, চর্বিহীন",
+      "requested": "Yogurt, Greek, plain, nonfat",
+      "reason": "no exact unique SR Legacy match",
+      "candidates": [
+        {
+          "fdc_id": "170903",
+          "description": "Yogurt, Greek, plain, lowfat"
+        },
+        {
+          "fdc_id": "170902",
+          "description": "Yogurt, Greek, vanilla, nonfat"
+        },
+        {
+          "fdc_id": "170907",
+          "description": "Yogurt, Greek, vanilla, lowfat"
+        }
+      ]
+    },
+    {
+      "key": "paneer",
+      "name_bn": "পনির, ভারতীয় ধরন",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "cheddar",
+      "name_bn": "চেডার চিজ",
+      "requested": "Cheese, cheddar",
+      "reason": "no exact unique SR Legacy match",
+      "candidates": [
+        {
+          "fdc_id": "173419",
+          "description": "Cheese, edam"
+        },
+        {
+          "fdc_id": "173415",
+          "description": "Cheese, cheshire"
+        },
+        {
+          "fdc_id": "173420",
+          "description": "Cheese, feta"
+        }
+      ]
+    },
+    {
+      "key": "oat_milk",
+      "name_bn": "ওট মিল্ক, চিনি ছাড়া",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "psyllium",
+      "name_bn": "ইসবগুলের ভুসি",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "little_millet",
+      "name_bn": "লিটল মিলেট, শুকনা",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "kodo_millet",
+      "name_bn": "কোদো মিলেট, শুকনা",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "barnyard_millet",
+      "name_bn": "বার্নইয়ার্ড মিলেট, শুকনা",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "horsegram",
+      "name_bn": "কুলথি ডাল, শুকনা",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "chana_roasted",
+      "name_bn": "ভাজা ছোলা, লবণ ছাড়া",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "banana_flower",
+      "name_bn": "মোচা বা কলার ফুল",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "banana_stem",
+      "name_bn": "কলার থোড়",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "jackfruit_green",
+      "name_bn": "এঁচোড় বা কাঁচা কাঁঠাল",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "moringa_flower",
+      "name_bn": "সজনে ফুল",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "kokum",
+      "name_bn": "কোকাম",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "seaweed_nori",
+      "name_bn": "নোরি সি-উইড",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    },
+    {
+      "key": "paneer_lowfat",
+      "name_bn": "লো-ফ্যাট পনির",
+      "requested": "",
+      "reason": "needs separate source review",
+      "candidates": []
+    }
+  ],
+  "warnings": [],
+  "usda_archive_sha256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+  "usda_download_url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+  "source_release": "2018-04",
+  "bd_records_unchanged": true,
+  "ifct_permission_supplied": false,
+  "carb_estimate_count": 141,
+  "clinical_review": "Not performed; generic reference values only",
+  "market_review": "Candidate list; most Bangladesh availability not individually verified",
+  "seo": "Main app deep links, not separate static pages",
+  "generated_utc": "2026-12-07T17:02:12.921614+00:00"
+}
