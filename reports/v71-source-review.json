@@ -1,0 +1,194 @@
+{
+  "review_method": "Compared raw FCT PDF text coordinates with extracted source tokens; rendered sample pages; no clinical validation.",
+  "records": [
+    {
+      "code": "09_0013",
+      "proximate_sum_g": 96.9,
+      "note": "Published proximate values do not sum to approximately 100 g; no invented correction.",
+      "name": "Catfish, Bacha, raw",
+      "pdf_page": 110,
+      "printed_page": 85,
+      "source_tokens": {
+        "energy_kcal": "(122)",
+        "energy_kj": "512",
+        "water_g": "72.2",
+        "protein_g": "16.1",
+        "fat_g": "6.4",
+        "carb_g": "0",
+        "fibre_g": "0",
+        "ash_g": "2.2"
+      },
+      "status": "source_row_matched_unresolved_source_inconsistency"
+    },
+    {
+      "code": "09_0014",
+      "proximate_sum_g": 96.1,
+      "note": "Published proximate values do not sum to approximately 100 g; no invented correction.",
+      "name": "Catfish, Pabda, raw",
+      "pdf_page": 110,
+      "printed_page": 85,
+      "source_tokens": {
+        "energy_kcal": "(95)",
+        "energy_kj": "398",
+        "water_g": "73.7",
+        "protein_g": "17.3",
+        "fat_g": "2.8",
+        "carb_g": "0",
+        "fibre_g": "0",
+        "ash_g": "2.3"
+      },
+      "status": "source_row_matched_unresolved_source_inconsistency"
+    },
+    {
+      "code": "09_0028",
+      "proximate_sum_g": 96.5,
+      "note": "Published proximate values do not sum to approximately 100 g; no invented correction.",
+      "name": "Giant river-catfish, raw",
+      "pdf_page": 116,
+      "printed_page": 91,
+      "source_tokens": {
+        "energy_kcal": "(75)",
+        "energy_kj": "318",
+        "water_g": "78.1",
+        "protein_g": "15.9",
+        "fat_g": "1.3",
+        "carb_g": "0",
+        "fibre_g": "0",
+        "ash_g": "1.2"
+      },
+      "status": "source_row_matched_unresolved_source_inconsistency"
+    },
+    {
+      "code": "09_0029",
+      "proximate_sum_g": 104.8,
+      "note": "Published proximate values do not sum to approximately 100 g; no invented correction.",
+      "name": "Giant sea perch, whole, dried",
+      "pdf_page": 116,
+      "printed_page": 91,
+      "source_tokens": {
+        "energy_kcal": "(318)",
+        "energy_kj": "1340",
+        "water_g": "20.1",
+        "protein_g": "60.2",
+        "fat_g": "8.6",
+        "carb_g": "0",
+        "fibre_g": "0",
+        "ash_g": "15.9"
+      },
+      "status": "source_row_matched_unresolved_source_inconsistency"
+    },
+    {
+      "code": "09_0049",
+      "proximate_sum_g": 103.3,
+      "note": "Published proximate values do not sum to approximately 100 g; no invented correction.",
+      "name": "Pomfret, Black, raw",
+      "pdf_page": 119,
+      "printed_page": 94,
+      "source_tokens": {
+        "energy_kcal": "(112)",
+        "energy_kj": "471",
+        "water_g": "78.9",
+        "protein_g": "19.6",
+        "fat_g": "3.7",
+        "carb_g": "0",
+        "fibre_g": "0",
+        "ash_g": "1.1"
+      },
+      "status": "source_row_matched_unresolved_source_inconsistency"
+    },
+    {
+      "code": "09_0050",
+      "proximate_sum_g": 96.7,
+      "note": "Published proximate values do not sum to approximately 100 g; no invented correction.",
+      "name": "Pomfret, Chinese Silver, raw",
+      "pdf_page": 119,
+      "printed_page": 94,
+      "source_tokens": {
+        "energy_kcal": "(103)",
+        "energy_kj": "432",
+        "water_g": "74.9",
+        "protein_g": "15.9",
+        "fat_g": "4.4",
+        "carb_g": "0",
+        "fibre_g": "0",
+        "ash_g": "1.5"
+      },
+      "status": "source_row_matched_unresolved_source_inconsistency"
+    },
+    {
+      "code": "10_0012",
+      "proximate_sum_g": 104.8,
+      "note": "Published proximate values do not sum to approximately 100 g; no invented correction.",
+      "name": "Lamb/mutton, meat, moderately fat, raw",
+      "pdf_page": 129,
+      "printed_page": 104,
+      "source_tokens": {
+        "energy_kcal": "(196)",
+        "energy_kj": "814",
+        "water_g": "71.5",
+        "protein_g": "18.5",
+        "fat_g": "13.5",
+        "carb_g": "0",
+        "fibre_g": "0",
+        "ash_g": "1.3"
+      },
+      "status": "source_row_matched_unresolved_source_inconsistency"
+    },
+    {
+      "code": "11_0001",
+      "proximate_sum_g": 96.6,
+      "note": "Published proximate values do not sum to approximately 100 g; no invented correction.",
+      "name": "Egg, chicken, farmed, raw",
+      "pdf_page": 136,
+      "printed_page": 111,
+      "source_tokens": {
+        "energy_kcal": "(139)",
+        "energy_kj": "579",
+        "water_g": "72.3",
+        "protein_g": "14.5",
+        "fat_g": "9.0",
+        "carb_g": "Tr",
+        "fibre_g": "0",
+        "ash_g": "0.8"
+      },
+      "status": "source_row_matched_unresolved_source_inconsistency"
+    },
+    {
+      "code": "11_0005",
+      "proximate_sum_g": 96.1,
+      "note": "Published proximate values do not sum to approximately 100 g; no invented correction.",
+      "name": "Egg, chicken, farmed, boiled* (without salt)",
+      "pdf_page": 136,
+      "printed_page": 111,
+      "source_tokens": {
+        "energy_kcal": "(158)",
+        "energy_kj": "658",
+        "water_g": "68.5",
+        "protein_g": "16.5",
+        "fat_g": "10.2",
+        "carb_g": "0",
+        "fibre_g": "0",
+        "ash_g": "0.9"
+      },
+      "status": "source_row_matched_unresolved_source_inconsistency"
+    },
+    {
+      "code": "15_0001",
+      "note": "Printed energy parentheses are reversed relative to most tables; 172 kcal and 731 kJ retained based on magnitude and heading.",
+      "name": "Baking powder",
+      "pdf_page": 159,
+      "printed_page": 134,
+      "source_tokens": {
+        "energy_kcal": "172",
+        "energy_kj": "(731)",
+        "water_g": "6.3",
+        "protein_g": "5.2",
+        "fat_g": "0",
+        "carb_g": "37.8",
+        "fibre_g": "0",
+        "ash_g": "50.7"
+      },
+      "status": "source_row_matched_energy_units_retained"
+    }
+  ]
+}
