@@ -1,0 +1,8 @@
+{
+  "input_sha256": "9f7c8eb5c08612a33492f6026a69b1fc4b850ea7d7dfc2b9b65674a95c9872c6",
+  "foods": 381,
+  "changed_source_cells": 1984,
+  "added_numeric": 1872,
+  "removed_numeric": 51,
+  "different_numeric": 61
+}
