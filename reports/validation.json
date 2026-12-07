@@ -1,0 +1,61 @@
+{
+  "food_count": 381,
+  "main_fields": 28,
+  "main_numeric_cells": 9803,
+  "annex_extracted_cells": 1528,
+  "annex_distinct_fields": 68,
+  "sample_checks_passed": 13,
+  "mock_patch_js_syntax": "passed",
+  "real_app_runtime": "not tested",
+  "source_review_flags": [
+    {
+      "code": "09_0013",
+      "proximate_sum_g": 96.9,
+      "note": "Source / extraction review; not automatically corrected"
+    },
+    {
+      "code": "09_0014",
+      "proximate_sum_g": 96.1,
+      "note": "Source / extraction review; not automatically corrected"
+    },
+    {
+      "code": "09_0028",
+      "proximate_sum_g": 96.5,
+      "note": "Source / extraction review; not automatically corrected"
+    },
+    {
+      "code": "09_0029",
+      "proximate_sum_g": 104.8,
+      "note": "Source / extraction review; not automatically corrected"
+    },
+    {
+      "code": "09_0049",
+      "proximate_sum_g": 103.3,
+      "note": "Source / extraction review; not automatically corrected"
+    },
+    {
+      "code": "09_0050",
+      "proximate_sum_g": 96.7,
+      "note": "Source / extraction review; not automatically corrected"
+    },
+    {
+      "code": "10_0012",
+      "proximate_sum_g": 104.8,
+      "note": "Source / extraction review; not automatically corrected"
+    },
+    {
+      "code": "11_0001",
+      "proximate_sum_g": 96.6,
+      "note": "Source / extraction review; not automatically corrected"
+    },
+    {
+      "code": "11_0005",
+      "proximate_sum_g": 96.1,
+      "note": "Source / extraction review; not automatically corrected"
+    },
+    {
+      "code": "15_0001",
+      "note": "Source energy parentheses differ; verify printed energy columns"
+    }
+  ]
+}

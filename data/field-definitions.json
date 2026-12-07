@@ -1,0 +1,418 @@
+{
+  "main": {
+    "edible_portion": {
+      "unit": "ratio",
+      "basis": "edible / as-purchased weight",
+      "tag": "EDIBLE"
+    },
+    "energy_kcal": {
+      "unit": "kcal",
+      "basis": "per 100 g edible portion",
+      "tag": "ENERC"
+    },
+    "energy_kj": {
+      "unit": "kJ",
+      "basis": "per 100 g edible portion",
+      "tag": "ENERC"
+    },
+    "water_g": {
+      "unit": "g",
+      "basis": "per 100 g edible portion",
+      "tag": "WATER"
+    },
+    "protein_g": {
+      "unit": "g",
+      "basis": "per 100 g edible portion",
+      "tag": "PROT"
+    },
+    "fat_g": {
+      "unit": "g",
+      "basis": "per 100 g edible portion",
+      "tag": "FATCE"
+    },
+    "carb_g": {
+      "unit": "g",
+      "basis": "per 100 g edible portion",
+      "tag": "CHOAVLDF"
+    },
+    "fibre_g": {
+      "unit": "g",
+      "basis": "per 100 g edible portion",
+      "tag": "FIBTG"
+    },
+    "ash_g": {
+      "unit": "g",
+      "basis": "per 100 g edible portion",
+      "tag": "ASH"
+    },
+    "calcium_mg": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion",
+      "tag": "CA"
+    },
+    "iron_mg": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion",
+      "tag": "FE"
+    },
+    "magnesium_mg": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion",
+      "tag": "MG"
+    },
+    "phosphorus_mg": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion",
+      "tag": "P"
+    },
+    "potassium_mg": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion",
+      "tag": "K"
+    },
+    "sodium_mg": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion",
+      "tag": "NA"
+    },
+    "zinc_mg": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion",
+      "tag": "ZN"
+    },
+    "copper_mg": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion",
+      "tag": "CU"
+    },
+    "vitamin_a_mcg": {
+      "unit": "µg",
+      "basis": "per 100 g edible portion",
+      "tag": "VITA_RAE"
+    },
+    "retinol_mcg": {
+      "unit": "µg",
+      "basis": "per 100 g edible portion",
+      "tag": "RETOL"
+    },
+    "beta_carotene_mcg": {
+      "unit": "µg",
+      "basis": "per 100 g edible portion",
+      "tag": "CARTBEQ"
+    },
+    "vitamin_d_mcg": {
+      "unit": "µg",
+      "basis": "per 100 g edible portion",
+      "tag": "VITD"
+    },
+    "vitamin_e_mg": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion",
+      "tag": "VITE"
+    },
+    "thiamin_mg": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion",
+      "tag": "THIA"
+    },
+    "riboflavin_mg": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion",
+      "tag": "RIBF"
+    },
+    "niacin_mg": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion",
+      "tag": "NIAEQ"
+    },
+    "vitamin_b6_mg": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion",
+      "tag": "VITB6A"
+    },
+    "folate_mcg": {
+      "unit": "µg",
+      "basis": "per 100 g edible portion",
+      "tag": "FOL"
+    },
+    "vitamin_c_mg": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion",
+      "tag": "ASCL"
+    }
+  },
+  "annex": {
+    "ALA": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion"
+    },
+    "ARG": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion"
+    },
+    "ASP": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion"
+    },
+    "CHOL": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion"
+    },
+    "CYS": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion"
+    },
+    "DPPH": {
+      "unit": "µmol TE",
+      "basis": "per 100 g edible portion"
+    },
+    "F10D0": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F12D0": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F14D0": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F14D1": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F14D1CN5": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F15D0": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F16D0": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F16D1": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F16D1CN7": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F17D0": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F18D0": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F18D1": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F18D1CN7": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F18D1N9": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F18D2": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F18D2CN6": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F18D3": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F18D3CN3": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F18D3N6": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F18D4": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F20D0": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F20D1": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F20D1CN11": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F20D1CN9": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F20D2": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F20D3": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F20D3N6": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F20D4": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F20D4N6": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F20D5CN3": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F22D0": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F22D1": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F22D1CN9": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F22D5CN3": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F22D6CN3": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F24D0": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F24D1CN9": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F4D0": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F6D0": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "F8D0": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "FAMS": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "FAPU": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "FASAT": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "GLU": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion"
+    },
+    "GLY": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion"
+    },
+    "HIS": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion"
+    },
+    "ILE": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion"
+    },
+    "LEU": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion"
+    },
+    "LYS": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion"
+    },
+    "MET": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion"
+    },
+    "ORAC": {
+      "unit": "µmol TE",
+      "basis": "per 100 g edible portion"
+    },
+    "OXALAC": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion"
+    },
+    "PHE": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion"
+    },
+    "PHYTAC": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion"
+    },
+    "PRO": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion"
+    },
+    "SER": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion"
+    },
+    "SUGAR": {
+      "unit": "g",
+      "basis": "per 100 g edible portion"
+    },
+    "THR": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion"
+    },
+    "TPC": {
+      "unit": "mg GAE",
+      "basis": "per 100 g edible portion"
+    },
+    "TRP": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion"
+    },
+    "TYR": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion"
+    },
+    "VAL": {
+      "unit": "mg",
+      "basis": "per 100 g edible portion"
+    }
+  }
+}
