@@ -11,7 +11,7 @@
     "code": "01_0002",
     "name_bn": "বনরুটি,বান/রোল",
     "name_en": "Bread, bun/roll",
-    "roman": "bonruti, bun/roll",
+    "roman": "Bonruti, bun/roll",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/bread-bun-roll-01-0002/"
   },
@@ -19,14 +19,14 @@
     "code": "01_0003",
     "name_bn": "পাউরুটি",
     "name_en": "Bread, white, for toasting",
-    "roman": "pauruti",
+    "roman": "Pawruti",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/bread-white-for-toasting-01-0003/"
   },
   {
     "code": "01_0004",
     "name_bn": "ভুট্টার আটা",
-    "name_en": "Maize/Corn flour, whole, white",
+    "name_en": "Maize/corn flour, whole, white",
     "roman": "Bhutta, atta",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/maize-corn-flour-whole-white-01-0004/"
@@ -34,7 +34,7 @@
   {
     "code": "01_0005",
     "name_bn": "ভুট্টা, শুকনা",
-    "name_en": "Maize/Corn, yellow, dried, raw",
+    "name_en": "Maize/corn, yellow, dried, raw",
     "roman": "Bhutta, shukna",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/maize-corn-yellow-dried-raw-01-0005/"
@@ -51,14 +51,14 @@
     "code": "01_0007",
     "name_bn": "চীনা, গোটা দানা",
     "name_en": "Millet, Proso, whole-grain, raw",
-    "roman": "Cheena, gota- dana",
+    "roman": "Cheena, gota-dana",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/millet-proso-whole-grain-raw-01-0007/"
   },
   {
     "code": "01_0008",
     "name_bn": "বাজরা, গোটা দানা",
-    "name_en": "Pear millet, whole- grain, raw",
+    "name_en": "Pear millet, whole-grain, raw",
     "roman": "Bajra, gota-dana",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/pear-millet-whole-grain-raw-01-0008/"
@@ -67,7 +67,7 @@
     "code": "01_0009",
     "name_bn": "পপকর্ন (ভুট্টা)",
     "name_en": "Popcorn, maize (salt added)",
-    "roman": "popcorn, Bhutta",
+    "roman": "Popcorn, Bhutta",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/popcorn-maize-salt-added-01-0009/"
   },
@@ -82,7 +82,7 @@
   {
     "code": "01_0011",
     "name_bn": "চিঁড়া, ভেজা",
-    "name_en": "Rice flakes, white grain, water-soaked",
+    "name_en": "Rice flakes, white grain, water- soaked",
     "roman": "Chira, veja",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/rice-flakes-white-grain-water-soaked-01-0011/"
@@ -91,7 +91,7 @@
     "code": "01_0012",
     "name_bn": "চাল,BR-28,মাঝারি দানা,সিদ্ধ,কলে ছাঁটা",
     "name_en": "Rice, BR-28, parboiled, milled, raw",
-    "roman": "Chal, BR-28, majhari dana, siddah, kole chata",
+    "roman": "Chal, BR-28, majhari dana, siddha, kolechata",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/rice-br-28-parboiled-milled-raw-01-0012/"
   },
@@ -99,7 +99,7 @@
     "code": "01_0013",
     "name_bn": "চাল,BR-11,সিদ্ধ,কলে ছাঁটা",
     "name_en": "Rice, BR-11, parboiled, milled, raw",
-    "roman": "Chal, BR-11, siddha, kole chata",
+    "roman": "Chal, BR-11, siddha, kolechata",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/rice-br-11-parboiled-milled-raw-01-0013/"
   },
@@ -107,7 +107,7 @@
     "code": "01_0014",
     "name_bn": "চাল,BR-16,সিদ্ধ,কলে ছাঁটা",
     "name_en": "Rice, BR-16, parboiled, milled, raw",
-    "roman": "Chal, BR-16, siddha, kole chata",
+    "roman": "Chal, BR-16, siddha, kolechata",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/rice-br-16-parboiled-milled-raw-01-0014/"
   },
@@ -115,7 +115,7 @@
     "code": "01_0015",
     "name_bn": "চাল,BR-26,সিদ্ধ,কলে ছাঁটা",
     "name_en": "Rice, BR-26, parboiled, milled, raw",
-    "roman": "Chal, BR-26, siddha, kole chata",
+    "roman": "Chal, BR-26, siddha, kolechata",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/rice-br-26-parboiled-milled-raw-01-0015/"
   },
@@ -123,7 +123,7 @@
     "code": "01_0016",
     "name_bn": "চাল,BR-3,সিদ্ধ,কলে ছাঁটা",
     "name_en": "Rice, BR-3, parboiled, milled, raw",
-    "roman": "Chal, BR-3, siddha, kole chata",
+    "roman": "Chal, BR-3, siddha, kolechata",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/rice-br-3-parboiled-milled-raw-01-0016/"
   },
@@ -131,7 +131,7 @@
     "code": "01_0017",
     "name_bn": "চাল, সিদ্ধ, কলে ছাঁটা, কাঁচা",
     "name_en": "Rice, BRRI Dhan-30, parboiled, milled, raw",
-    "roman": "Chal, BRRI Dhan- 30, siddha, kole chata",
+    "roman": "Chal, BRRI Dhan-30, siddha, kole chata",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/rice-brri-dhan-30-parboiled-milled-raw-01-0017/"
   },
@@ -139,7 +139,7 @@
     "code": "01_0018",
     "name_bn": "চাল, সিদ্ধ, কলে ছাঁটা, কাঁচা",
     "name_en": "Rice, BRRI Dhan-40, parboiled, milled, raw",
-    "roman": "Chal, BRRI Dhan- 40, siddha, kole chata",
+    "roman": "Chal, BRRI Dhan-40, siddha, kolechata",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/rice-brri-dhan-40-parboiled-milled-raw-01-0018/"
   },
@@ -155,7 +155,7 @@
     "code": "01_0020",
     "name_bn": "চাল,সিদ্ধ,ঢেঁকি ছাঁটা",
     "name_en": "Rice, brown, parboiled, home- pounded, raw",
-    "roman": "Chal, siddha, deki chata",
+    "roman": "Chal, siddha, dhekichata",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/rice-brown-parboiled-home-pounded-raw-01-0020/"
   },
@@ -163,7 +163,7 @@
     "code": "01_0021",
     "name_bn": "চাল,লাল,সিদ্ধ,কলে ছাঁটা",
     "name_en": "Rice, brown, parboiled, milled, raw",
-    "roman": "Chal, lal, siddha, kole chata",
+    "roman": "Chal, lal, siddha, kolechata",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/rice-brown-parboiled-milled-raw-01-0021/"
   },
@@ -187,7 +187,7 @@
     "code": "01_0024",
     "name_bn": "চাল,আতপ,সুগন্ধি,চিকন দানা,ঢেঁকি ছাঁটা",
     "name_en": "Rice, white, sunned, aromatic, raw",
-    "roman": "Chal, atap, sugondhi, chikon dana, deki chata",
+    "roman": "Chal, atop, sugondhi, chikon dana, dhekichata",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/rice-white-sunned-aromatic-raw-01-0024/"
   },
@@ -195,7 +195,7 @@
     "code": "01_0025",
     "name_bn": "চাল,আতপ,HYV,কলে ছাঁটা,কাঁচা",
     "name_en": "Rice, white, sunned, polished, milled, raw",
-    "roman": "Chal, atop, HYV, kole chata, raw",
+    "roman": "Chal, atop, HYV, kolechata, raw",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/rice-white-sunned-polished-milled-raw-01-0025/"
   },
@@ -218,15 +218,15 @@
   {
     "code": "01_0028",
     "name_bn": "ভুট্টা,কাঁচা",
-    "name_en": "Sweetcorn, yellow, on-the cob, raw",
+    "name_en": "Sweet corn, yellow, on the cob, raw",
     "roman": "Bhutta, kancha",
     "category": "Cereals and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/sweetcorn-yellow-on-the-cob-raw-01-0028/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/sweet-corn-yellow-on-the-cob-raw-01-0028/"
   },
   {
     "code": "01_0029",
     "name_bn": "সেমাই",
-    "name_en": "Vermicelli, wheat , raw",
+    "name_en": "Vermicelli, wheat, raw",
     "roman": "Semai",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/vermicelli-wheat-raw-01-0029/"
@@ -267,7 +267,7 @@
     "code": "01_0034",
     "name_bn": "মিষ্টি বিস্কুট",
     "name_en": "Biscuit, sweet*",
-    "roman": "misti biscuit",
+    "roman": "Misti biscuit",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/biscuit-sweet-01-0034/"
   },
@@ -289,7 +289,7 @@
   },
   {
     "code": "01_0037",
-    "name_bn": "চাল, সিদ্ধ, লবণ ছাড়া",
+    "name_bn": "ভাত, BR-28, সিদ্ধ, লবণ ছাড়া",
     "name_en": "Rice, BR-28, boiled* (without salt)",
     "roman": "Bhat, BR-28, bosa bhat",
     "category": "Cereals and their products",
@@ -297,23 +297,23 @@
   },
   {
     "code": "01_0038",
-    "name_bn": "ঢেঁকি ছাঁটা সিদ্ধ লাল চাল এর ভাত",
+    "name_bn": "ভাত, ঢেঁকিছাঁটা বাদামি চাল, সিদ্ধ, লবণ ছাড়া",
     "name_en": "Rice, brown, home-pounded, boiled* (without salt)",
-    "roman": "Deki chata siddho lal chal er bhat",
+    "roman": "Bhat, siddha, dhekichata",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/rice-brown-home-pounded-boiled-without-salt-01-0038/"
   },
   {
     "code": "01_0039",
-    "name_bn": "কলে ছাঁটা সিদ্ধ লাল চাল এর ভাত",
-    "name_en": "Rice, brown, parboiled, milled, boiled*(without salt)",
-    "roman": "Kole chata siddha lal chal er bhat",
+    "name_bn": "ভাত, বাদামি চাল, সিদ্ধ, লবণ ছাড়া",
+    "name_en": "Rice, brown, parboiled, milled, boiled* (without salt)",
+    "roman": "Bhat, lal, siddha, kolechata",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/rice-brown-parboiled-milled-boiled-without-salt-01-0039/"
   },
   {
     "code": "01_0040",
-    "name_bn": "চাল, আতপ, সুগন্ধি, সাদা, সিদ্ধ",
+    "name_bn": "ভাত, সুগন্ধি আতপ চাল, সিদ্ধ, লবণ ছাড়া",
     "name_en": "Rice, white, sunned, aromatic, boiled* (without salt)",
     "roman": "Bhat, Sugondhi, bosa bhat",
     "category": "Cereals and their products",
@@ -321,9 +321,9 @@
   },
   {
     "code": "01_0041",
-    "name_bn": "চাল, কলে ছাঁটা, আতপ, পালিশ করা, সাদা",
+    "name_bn": "ভাত, আতপ চাল, সিদ্ধ, লবণ ছাড়া",
     "name_en": "Rice, white, sunned, polished, milled, boiled* (without salt)",
-    "roman": "Bhat, Atap, bosa bhat",
+    "roman": "Bhat, Atop, bosa bhat",
     "category": "Cereals and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/rice-white-sunned-polished-milled-boiled-without-salt-01-0041/"
   },
@@ -346,39 +346,39 @@
   {
     "code": "02_0001",
     "name_bn": "ছোলা ডাল, ভাঙা, খোসা ছাড়ানো, শুকনা, কাঁচা",
-    "name_en": "Bengal gram, dehulled, split v dried, raw",
-    "roman": "hholar dal, anga",
+    "name_en": "Bengal gram, dehulled, split, dried, raw",
+    "roman": "Cholar dal, vanga",
     "category": "Pulses, legumes and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/bengal-gram-dehulled-split-v-dried-raw-02-0001/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/bengal-gram-dehulled-split-dried-raw-02-0001/"
   },
   {
     "code": "02_0002",
     "name_bn": "ছোলা,শুকনা",
-    "name_en": "Bengal gram, whole dried, raw",
-    "roman": "hhola, shukna",
+    "name_en": "Bengal gram, whole, dried, raw",
+    "roman": "Chola, shukna",
     "category": "Pulses, legumes and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/bengal-gram-whole-dried-raw-02-0002/"
   },
   {
     "code": "02_0003",
     "name_bn": "মাষকলাই ডাল, খোসা ছাড়ানো, শুকনা, কাঁচা",
-    "name_en": "Black gram, dehulled, dried a raw",
-    "roman": "ashkalai dal, sto",
+    "name_en": "Black gram, dehulled, dried, raw",
+    "roman": "Mashkalai dal, asto",
     "category": "Pulses, legumes and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/black-gram-dehulled-dried-a-raw-02-0003/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/black-gram-dehulled-dried-raw-02-0003/"
   },
   {
     "code": "02_0004",
     "name_bn": "মাষকলাই ডাল, ভাঙা, শুকনা, কাঁচা",
-    "name_en": "Black gram, split dried, raw v",
-    "roman": "askalai dal, anga",
+    "name_en": "Black gram, split, dried, raw",
+    "roman": "Maskalai dal, vanga",
     "category": "Pulses, legumes and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/black-gram-split-dried-raw-v-02-0004/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/black-gram-split-dried-raw-02-0004/"
   },
   {
     "code": "02_0005",
     "name_bn": "মুগ ডাল, ভাঙা, সবুজ, শুকনা, কাঁচা",
-    "name_en": "Green gram, split dried, raw",
+    "name_en": "Green gram, split, dried, raw",
     "roman": "Mung dal, vanga",
     "category": "Pulses, legumes and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/green-gram-split-dried-raw-02-0005/"
@@ -394,7 +394,7 @@
   {
     "code": "02_0007",
     "name_bn": "খেসারি ডাল, ভাঙা, শুকনা, কাঁচা",
-    "name_en": "Grass pea, split dried, raw",
+    "name_en": "Grass pea, split, dried, raw",
     "roman": "Khesari dal, vanga",
     "category": "Pulses, legumes and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/grass-pea-split-dried-raw-02-0007/"
@@ -403,7 +403,7 @@
     "code": "02_0008",
     "name_bn": "মসুর ডাল, শুকনা, কাঁচা",
     "name_en": "Lentil, dried, raw",
-    "roman": "mosur dal Lens",
+    "roman": "Mosur dal",
     "category": "Pulses, legumes and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/lentil-dried-raw-02-0008/"
   },
@@ -434,10 +434,10 @@
   {
     "code": "02_0012",
     "name_bn": "ছোলা, সিদ্ধ, লবণ ছাড়া",
-    "name_en": "Bengal gram, whole, boiled* l (without salt)",
-    "roman": "hhola siddha, obon chara",
+    "name_en": "Bengal gram, whole, boiled* (without salt)",
+    "roman": "Chola siddha, lobon chara",
     "category": "Pulses, legumes and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/bengal-gram-whole-boiled-l-without-salt-02-0012/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/bengal-gram-whole-boiled-without-salt-02-0012/"
   },
   {
     "code": "02_0013",
@@ -457,11 +457,11 @@
   },
   {
     "code": "02_0015",
-    "name_bn": "তেল, সিদ্ধ, লবণ ছাড়া",
-    "name_en": "Lentis, boiled* (without salt) s c",
-    "roman": "mosur dal Lens iddha, lobon hara",
+    "name_bn": "মসুর ডাল, সিদ্ধ, লবণ ছাড়া",
+    "name_en": "Lentil, boiled* (without salt)",
+    "roman": "Mosur dal siddha, lobon chara",
     "category": "Pulses, legumes and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/lentis-boiled-without-salt-s-c-02-0015/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/lentil-boiled-without-salt-02-0015/"
   },
   {
     "code": "02_0016",
@@ -473,7 +473,7 @@
   },
   {
     "code": "03_0001",
-    "name_bn": "নটে শাক, কাঁচা",
+    "name_bn": "ডাঁটা, কাঁচা",
     "name_en": "Amaranth, stem, raw",
     "roman": "Data",
     "category": "Vegetables and their products",
@@ -498,16 +498,16 @@
   {
     "code": "03_0004",
     "name_bn": "বিটরুট",
-    "name_en": "Beetroot, red, raw",
-    "roman": "eet",
+    "name_en": "Beet root, red, raw",
+    "roman": "Beet",
     "category": "Vegetables and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/beetroot-red-raw-03-0004/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/beet-root-red-raw-03-0004/"
   },
   {
     "code": "03_0005",
     "name_bn": "বেগুন,কালো লম্বা",
     "name_en": "Brinjal, purple, long, raw",
-    "roman": "Begun, kalo lomba",
+    "roman": "Begun, kalo, lomba",
     "category": "Vegetables and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/brinjal-purple-long-raw-03-0005/"
   },
@@ -650,10 +650,10 @@
   {
     "code": "03_0023",
     "name_bn": "ঢেঁড়স",
-    "name_en": "Okra/Lady’s finger, raw",
+    "name_en": "Okra/ladies finger, raw",
     "roman": "Dheros",
     "category": "Vegetables and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/okra-lady-s-finger-raw-03-0023/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/okra-ladies-finger-raw-03-0023/"
   },
   {
     "code": "03_0024",
@@ -706,16 +706,16 @@
   {
     "code": "03_0030",
     "name_bn": "টমেটো,কাঁচা",
-    "name_en": "Tomato, green raw",
-    "roman": "Tomato, kancha",
+    "name_en": "Tomato, green, raw",
+    "roman": "Kancha tomato",
     "category": "Vegetables and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/tomato-green-raw-03-0030/"
   },
   {
     "code": "03_0031",
     "name_bn": "টমেটো,পাকা",
-    "name_en": "Tomato, red, ripe , raw",
-    "roman": "Tomato, paka",
+    "name_en": "Tomato, red, ripe, raw",
+    "roman": "Paka tomato",
     "category": "Vegetables and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/tomato-red-ripe-raw-03-0031/"
   },
@@ -755,7 +755,7 @@
     "code": "03_0036",
     "name_bn": "ফুলকপি, সিদ্ধ, লবণ ছাড়া",
     "name_en": "Cauliflower, boiled* (without salt)",
-    "roman": "Fulkopi siddha, Br lobon chara va",
+    "roman": "Fulkopi siddha, lobon chara",
     "category": "Vegetables and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/cauliflower-boiled-without-salt-03-0036/"
   },
@@ -763,7 +763,7 @@
     "code": "03_0037",
     "name_bn": "বরবটি, সিদ্ধ, লবণ ছাড়া",
     "name_en": "Cowpea, boiled* (without salt)",
-    "roman": "Borboti siddha, Vign lobon chara",
+    "roman": "Borboti siddha, lobon chara",
     "category": "Vegetables and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/cowpea-boiled-without-salt-03-0037/"
   },
@@ -786,10 +786,10 @@
   {
     "code": "03_0040",
     "name_bn": "ঢেঁড়স সিদ্ধ,লবণ ছাড়া",
-    "name_en": "Okra/Lady’s finger, boiled* (without salt)",
+    "name_en": "Okra/ladies finger, boiled* (without salt)",
     "roman": "Dheros siddha, lobon chara",
     "category": "Vegetables and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/okra-lady-s-finger-boiled-without-salt-03-0040/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/okra-ladies-finger-boiled-without-salt-03-0040/"
   },
   {
     "code": "03_0041",
@@ -826,15 +826,15 @@
   {
     "code": "03_0045",
     "name_bn": "টমেটো, লাল, সিদ্ধ, পাকা",
-    "name_en": "Tomato, red, ripe, boiled* (without sal",
-    "roman": "Tomato paka t) siddha, lobon chara",
+    "name_en": "Tomato, red, ripe, boiled* (without salt)",
+    "roman": "Paka tomato siddha, lobon chara",
     "category": "Vegetables and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/tomato-red-ripe-boiled-without-sal-03-0045/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/tomato-red-ripe-boiled-without-salt-03-0045/"
   },
   {
     "code": "03_0046",
     "name_bn": "ঢেঁড়স-টমেটো ভুনা",
-    "name_en": "Lady’s finger- tomato bhuna*",
+    "name_en": "Lady’s finger-tomato bhuna *",
     "roman": "Dheros-tomato bhuna",
     "category": "Vegetables and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/lady-s-finger-tomato-bhuna-03-0046/"
@@ -874,15 +874,15 @@
   {
     "code": "04_0003",
     "name_bn": "নটে শাক, কাঁচা",
-    "name_en": "Amaranth leaves, spiney, raw",
-    "roman": "Kanta notay shak Ama",
+    "name_en": "Amaranth, leaves, spiney, raw",
+    "roman": "Kanta notay shak",
     "category": "Leafy vegetables",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/amaranth-leaves-spiney-raw-04-0003/"
   },
   {
     "code": "04_0004",
     "name_bn": "লাল শাক",
-    "name_en": "Amaranth leaves, red, raw",
+    "name_en": "Amaranth, leaves, red, raw",
     "roman": "Lal shak",
     "category": "Leafy vegetables",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/amaranth-leaves-red-raw-04-0004/"
@@ -891,7 +891,7 @@
     "code": "04_0005",
     "name_bn": "নটে শাক, সবুজ, কাঁচা",
     "name_en": "Amaranth, leaves, green, raw",
-    "roman": "Data shak",
+    "roman": "Sobuj data shak",
     "category": "Leafy vegetables",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/amaranth-leaves-green-raw-04-0005/"
   },
@@ -907,7 +907,7 @@
     "code": "04_0007",
     "name_bn": "বিট শাক, সবুজ",
     "name_en": "Beet greens leaves",
-    "roman": "eet shak",
+    "roman": "Beet shak",
     "category": "Leafy vegetables",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/beet-greens-leaves-04-0007/"
   },
@@ -915,7 +915,7 @@
     "code": "04_0008",
     "name_bn": "বৈট্যা শাক, কাঁচা",
     "name_en": "Bengal dayflower, leaves, raw",
-    "roman": "at baitta shak b",
+    "roman": "Bat baitta shak",
     "category": "Leafy vegetables",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/bengal-dayflower-leaves-raw-04-0008/"
   },
@@ -923,17 +923,17 @@
     "code": "04_0009",
     "name_bn": "করলা, সবুজ, কাঁচা",
     "name_en": "Bitter gourd leaves, green, raw",
-    "roman": "orola shak c",
+    "roman": "Korola shak",
     "category": "Leafy vegetables",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/bitter-gourd-leaves-green-raw-04-0009/"
   },
   {
     "code": "04_0010",
     "name_bn": "লাউ, কাঁচা",
-    "name_en": "Bottle gourd leaves, winter and summer, raw",
-    "roman": "au shak",
+    "name_en": "Bottle gourd leaves, raw",
+    "roman": "Lau shak",
     "category": "Leafy vegetables",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/bottle-gourd-leaves-winter-and-summer-raw-04-0010/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/bottle-gourd-leaves-raw-04-0010/"
   },
   {
     "code": "04_0011",
@@ -971,7 +971,7 @@
     "code": "04_0015",
     "name_bn": "বরবটি, কাঁচা",
     "name_en": "Cowpea, leaves, raw",
-    "roman": "Borboti pata Vign",
+    "roman": "Borboti pata",
     "category": "Leafy vegetables",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/cowpea-leaves-raw-04-0015/"
   },
@@ -994,16 +994,16 @@
   {
     "code": "04_0018",
     "name_bn": "ঢেঁকি শাক দি এস ভু",
-    "name_en": "Farn, leaves, raw",
-    "roman": "Dheki shak Di es vu",
+    "name_en": "Fern, leaves, raw",
+    "roman": "Dheki shak",
     "category": "Leafy vegetables",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/farn-leaves-raw-04-0018/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/fern-leaves-raw-04-0018/"
   },
   {
     "code": "04_0019",
     "name_bn": "মেথি, কাঁচা",
     "name_en": "Fenugreek, leaves, raw",
-    "roman": "Methi shak Tr fo",
+    "roman": "Methi shak",
     "category": "Leafy vegetables",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/fenugreek-leaves-raw-04-0019/"
   },
@@ -1019,7 +1019,7 @@
     "code": "04_0021",
     "name_bn": "পাট শাক, কাঁচা",
     "name_en": "Jute leaves, raw",
-    "roman": "at shak Corc",
+    "roman": "Pat shak",
     "category": "Leafy vegetables",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/jute-leaves-raw-04-0021/"
   },
@@ -1027,7 +1027,7 @@
     "code": "04_0022",
     "name_bn": "মিষ্টিকুমড়া, কাঁচা",
     "name_en": "Pumpkin leaves, raw",
-    "roman": "misti kumra shak Cu",
+    "roman": "Misti kumra shak",
     "category": "Leafy vegetables",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/pumpkin-leaves-raw-04-0022/"
   },
@@ -1106,16 +1106,16 @@
   {
     "code": "04_0032",
     "name_bn": "লাল শাক,সিদ্ধ,লবণ ছাড়া",
-    "name_en": "Amaranth leaves, red, boiled* (without salt)",
-    "roman": "Lal shak, siddha, lobon chara",
+    "name_en": "Amaranth, leaves, red, boiled* (without salt)",
+    "roman": "Lal shak siddha, lobon chara",
     "category": "Leafy vegetables",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/amaranth-leaves-red-boiled-without-salt-04-0032/"
   },
   {
     "code": "04_0033",
     "name_bn": "নটে শাক, সবুজ, সিদ্ধ, লবণ ছাড়া",
-    "name_en": "Amaranth leaves, green, boiled* (without salt)",
-    "roman": "Data shak, sobuj, siddha, lobon chara",
+    "name_en": "Amaranth, leaves, green, boiled* (without salt)",
+    "roman": "Sobuj data shak siddha, lobon chara",
     "category": "Leafy vegetables",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/amaranth-leaves-green-boiled-without-salt-04-0033/"
   },
@@ -1130,7 +1130,7 @@
   {
     "code": "04_0035",
     "name_bn": "পালং শাক সিদ্ধ,লবণ ছাড়া",
-    "name_en": "Spinach, boiled*(without salt)",
+    "name_en": "Spinach, boiled* (without salt)",
     "roman": "Palong shak siddha, lobon chara",
     "category": "Leafy vegetables",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/spinach-boiled-without-salt-04-0035/"
@@ -1138,7 +1138,7 @@
   {
     "code": "04_0036",
     "name_bn": "পুঁই শাক সিদ্ধ,লবণ ছাড়া",
-    "name_en": "Indian spinach, boiled*(without salt)",
+    "name_en": "Indian spinach, boiled* (without salt)",
     "roman": "Pui shak siddha, lobon chara",
     "category": "Leafy vegetables",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/indian-spinach-boiled-without-salt-04-0036/"
@@ -1147,15 +1147,15 @@
     "code": "05_0001",
     "name_bn": "কচুর মুখী",
     "name_en": "Colocasia/Taro, corm, raw",
-    "roman": "Kochur Mukhi",
+    "roman": "Kochur mukhi",
     "category": "Starchy roots, tubers and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/colocasia-taro-corm-raw-05-0001/"
   },
   {
     "code": "05_0002",
     "name_bn": "কচু, কাঁচা",
-    "name_en": "Colocasia/Taro/ Tannia, cormel, raw",
-    "roman": "Dudh kochu v",
+    "name_en": "Colocasia/Taro/Tannia, cormel, raw",
+    "roman": "Dudh kochu",
     "category": "Starchy roots, tubers and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/colocasia-taro-tannia-cormel-raw-05-0002/"
   },
@@ -1163,7 +1163,7 @@
     "code": "05_0003",
     "name_bn": "ওল কচু",
     "name_en": "Elephant foot, corm, raw",
-    "roman": "Ole Kochu",
+    "roman": "Ole kochu",
     "category": "Starchy roots, tubers and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/elephant-foot-corm-raw-05-0003/"
   },
@@ -1171,17 +1171,17 @@
     "code": "05_0004",
     "name_bn": "মানকচু",
     "name_en": "Giant taro, corm, raw",
-    "roman": "Mankochu",
+    "roman": "Mann kochu",
     "category": "Starchy roots, tubers and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/giant-taro-corm-raw-05-0004/"
   },
   {
     "code": "05_0005",
     "name_bn": "আলু, কাঁচা",
-    "name_en": "Potato, Diamond, raw k",
-    "roman": "ol alu, So iamond jat, hosa chara",
+    "name_en": "Potato, Diamond, raw",
+    "roman": "Gol alu, Diamond jat, khosa chara",
     "category": "Starchy roots, tubers and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/potato-diamond-raw-k-05-0005/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/potato-diamond-raw-05-0005/"
   },
   {
     "code": "05_0006",
@@ -1194,7 +1194,7 @@
   {
     "code": "05_0007",
     "name_bn": "মিষ্টি আলু, হলুদ, কাঁচা",
-    "name_en": "Sweet potato, pale- yellow flesh, raw",
+    "name_en": "Sweet potato, pale-yellow flesh, raw",
     "roman": "Misti alu, holdey",
     "category": "Starchy roots, tubers and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/sweet-potato-pale-yellow-flesh-raw-05-0007/"
@@ -1202,16 +1202,16 @@
   {
     "code": "05_0008",
     "name_bn": "মিষ্টি আলু, হলুদ, বেগুনি, কাঁচা",
-    "name_en": "Sweet potato, skin purple, flesh pale- yellow, raw",
-    "roman": "Misti alu, Lal khosa",
+    "name_en": "Sweet potato, skin purple, flesh pale- yellow, raw (without skin)",
+    "roman": "Misti alu, lal khosa",
     "category": "Starchy roots, tubers and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/sweet-potato-skin-purple-flesh-pale-yellow-raw-05-0008/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/sweet-potato-skin-purple-flesh-pale-yellow-raw-without-skin-05-0008/"
   },
   {
     "code": "05_0009",
     "name_bn": "মিষ্টি আলু, সাদা, কাঁচা",
     "name_en": "Sweet potato, white flesh, raw",
-    "roman": "Misti Alu, Sada",
+    "roman": "Misti alu, sada",
     "category": "Starchy roots, tubers and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/sweet-potato-white-flesh-raw-05-0009/"
   },
@@ -1219,7 +1219,7 @@
     "code": "05_0010",
     "name_bn": "ওল, কাঁচা",
     "name_en": "Yam, tuber, raw",
-    "roman": "Bon Alu, Bivinno projati 1 rsity of",
+    "roman": "Bon alu, bivinno projati",
     "category": "Starchy roots, tubers and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/yam-tuber-raw-05-0010/"
   },
@@ -1227,22 +1227,22 @@
     "code": "05_0011",
     "name_bn": "কচুর মুখী সিদ্ধ,লবণ ছাড়া",
     "name_en": "Colocasia/Taro, boiled* (without salt)",
-    "roman": "Kochur Mukhi siddha, lobon chara",
+    "roman": "Kochur mukhi siddha, lobon chara",
     "category": "Starchy roots, tubers and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/colocasia-taro-boiled-without-salt-05-0011/"
   },
   {
     "code": "05_0012",
     "name_bn": "আলু, সিদ্ধ, লবণ ছাড়া",
-    "name_en": "Potato, Diamond, l boiled* (without salt)",
-    "roman": "ol alu siddha, So obon chara",
+    "name_en": "Potato, Diamond, boiled* (without salt)",
+    "roman": "Gol alu siddha, lobon chara",
     "category": "Starchy roots, tubers and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/potato-diamond-l-boiled-without-salt-05-0012/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/potato-diamond-boiled-without-salt-05-0012/"
   },
   {
     "code": "05_0013",
     "name_bn": "মিষ্টি আলু, হলুদ, সিদ্ধ, লবণ ছাড়া",
-    "name_en": "Sweet potato, pale- yellow flesh, boiled* (without salt)",
+    "name_en": "Sweet potato, pale-yellow flesh, boiled* (without salt)",
     "roman": "Misti alu, holdey, siddha, lobon chara",
     "category": "Starchy roots, tubers and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/sweet-potato-pale-yellow-flesh-boiled-without-salt-05-0013/"
@@ -1274,10 +1274,10 @@
   {
     "code": "05_0017",
     "name_bn": "দুধ কচু সিদ্ধ,লবণ ছাড়া",
-    "name_en": "Colocasia/Taro/T annia, cormel, boiled* (without salt)",
+    "name_en": "Colocasia/Taro/Tannia, cormel, boiled* (without salt)",
     "roman": "Dudh kochu siddha, lobon chara",
     "category": "Starchy roots, tubers and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/colocasia-taro-t-annia-cormel-boiled-without-salt-05-0017/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/colocasia-taro-tannia-cormel-boiled-without-salt-05-0017/"
   },
   {
     "code": "05_0018",
@@ -1291,7 +1291,7 @@
     "code": "05_0019",
     "name_bn": "মানকচু সিদ্ধ,লবণ ছাড়া",
     "name_en": "Giant taro, corm, boiled* (without salt)",
-    "roman": "Mankochu siddha, lobon chara",
+    "roman": "Mann kochu siddha, lobon chara",
     "category": "Starchy roots, tubers and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/giant-taro-corm-boiled-without-salt-05-0019/"
   },
@@ -1306,10 +1306,10 @@
   {
     "code": "05_0021",
     "name_bn": "আলু",
-    "name_en": "Potato Mash* l",
-    "roman": "lu siddha, obon soho",
+    "name_en": "Potato Mash*",
+    "roman": "Alu siddha, lobon soho",
     "category": "Starchy roots, tubers and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/potato-mash-l-05-0021/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/potato-mash-05-0021/"
   },
   {
     "code": "06_0001",
@@ -1338,7 +1338,7 @@
   {
     "code": "06_0004",
     "name_bn": "নারিকেল দুধ",
-    "name_en": "Coconut Milk",
+    "name_en": "Coconut milk",
     "roman": "Narikel dudh",
     "category": "Nuts, seeds and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/coconut-milk-06-0004/"
@@ -1362,42 +1362,42 @@
   {
     "code": "06_0007",
     "name_bn": "চিনাবাদাম, কাঁচা",
-    "name_en": "Groundnuts/Pea nut, raw",
+    "name_en": "Groundnuts/Peanut, raw",
     "roman": "China badam",
     "category": "Nuts, seeds and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/groundnuts-pea-nut-raw-06-0007/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/groundnuts-peanut-raw-06-0007/"
   },
   {
     "code": "06_0008",
     "name_bn": "কাঁঠালের বিচি, কাঁচা",
     "name_en": "Jackfruit seeds, raw",
-    "roman": "Kathal er bichi h",
+    "roman": "Kathal er bichi",
     "category": "Nuts, seeds and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/jackfruit-seeds-raw-06-0008/"
   },
   {
     "code": "06_0009",
     "name_bn": "তিসি, কাঁচা",
-    "name_en": "Linseed,Tisi, raw",
-    "roman": "isi Linu",
+    "name_en": "Linseed, raw",
+    "roman": "Tisi",
     "category": "Nuts, seeds and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/linseed-tisi-raw-06-0009/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/linseed-raw-06-0009/"
   },
   {
     "code": "06_0010",
     "name_bn": "পদ্মবীজ, শুকনা",
-    "name_en": "Lotus seeds, Pod dried shu",
-    "roman": "do gota, Nelu kna",
+    "name_en": "Lotus seeds, dried",
+    "roman": "Poddo gota, shukna",
     "category": "Nuts, seeds and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/lotus-seeds-pod-dried-shu-06-0010/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/lotus-seeds-dried-06-0010/"
   },
   {
     "code": "06_0011",
     "name_bn": "পদ্মবীজ, সবুজ",
-    "name_en": "Lotus seeds, green k",
-    "roman": "oddo gota, Nelu ancha",
+    "name_en": "Lotus seeds, green",
+    "roman": "Poddo gota, kancha",
     "category": "Nuts, seeds and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/lotus-seeds-green-k-06-0011/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/lotus-seeds-green-06-0011/"
   },
   {
     "code": "06_0012",
@@ -1483,7 +1483,7 @@
     "code": "07_0006",
     "name_bn": "ধনেপাতা, কাঁচা",
     "name_en": "Coriander leaves, raw",
-    "roman": "Dhone pata s",
+    "roman": "Dhone pata",
     "category": "Spices, condiments and herbs",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/coriander-leaves-raw-07-0006/"
   },
@@ -1491,7 +1491,7 @@
     "code": "07_0007",
     "name_bn": "ধনিয়া",
     "name_en": "Coriander seed, dry",
-    "roman": "Dhonia s",
+    "roman": "Dhonia",
     "category": "Spices, condiments and herbs",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/coriander-seed-dry-07-0007/"
   },
@@ -1515,7 +1515,7 @@
     "code": "07_0010",
     "name_bn": "মেথি",
     "name_en": "Fenugreek seeds",
-    "roman": "Methi Tr fo",
+    "roman": "Methi",
     "category": "Spices, condiments and herbs",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/fenugreek-seeds-07-0010/"
   },
@@ -1530,16 +1530,16 @@
   {
     "code": "07_0012",
     "name_bn": "থানকুনি পাতা, কাঁচা",
-    "name_en": "Indian penny wort, raw",
+    "name_en": "Indian pennywort, raw",
     "roman": "Thankuni pata",
     "category": "Spices, condiments and herbs",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/indian-penny-wort-raw-07-0012/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/indian-pennywort-raw-07-0012/"
   },
   {
     "code": "07_0013",
     "name_bn": "লেমনগ্রাস, কাঁচা",
     "name_en": "Lemon grass, raw",
-    "roman": "emon ghas Cymb",
+    "roman": "Lemon ghas",
     "category": "Spices, condiments and herbs",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/lemon-grass-raw-07-0013/"
   },
@@ -1547,7 +1547,7 @@
     "code": "07_0014",
     "name_bn": "লেবুর খোসা, কাঁচা",
     "name_en": "Lemon peel, raw",
-    "roman": "ebur khosa Citr",
+    "roman": "Lebur khosa",
     "category": "Spices, condiments and herbs",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/lemon-peel-raw-07-0014/"
   },
@@ -1579,7 +1579,7 @@
     "code": "07_0018",
     "name_bn": "পোস্তদানা",
     "name_en": "Poppy seeds",
-    "roman": "osto dana",
+    "roman": "Posto dana",
     "category": "Spices, condiments and herbs",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/poppy-seeds-07-0018/"
   },
@@ -1635,7 +1635,7 @@
     "code": "08_0005",
     "name_bn": "ব্রেডফ্রুট, কাঁচা",
     "name_en": "Breadfruit, raw",
-    "roman": "adar",
+    "roman": "Madar",
     "category": "Fruits",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/breadfruit-raw-08-0005/"
   },
@@ -1691,7 +1691,7 @@
     "code": "08_0012",
     "name_bn": "আমলকী, কাঁচা",
     "name_en": "Emblic, raw",
-    "roman": "Amloki Ph em",
+    "roman": "Amloki",
     "category": "Fruits",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/emblic-raw-08-0012/"
   },
@@ -1699,7 +1699,7 @@
     "code": "08_0013",
     "name_bn": "ডুমুর, কাঁচা, পাকা",
     "name_en": "Fig, ripe, raw",
-    "roman": "Dumur, paka Fi",
+    "roman": "Dumur, paka",
     "category": "Fruits",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/fig-ripe-raw-08-0013/"
   },
@@ -1715,7 +1715,7 @@
     "code": "08_0015",
     "name_bn": "পেয়ারা, সবুজ, কাঁচা",
     "name_en": "Guava, green, raw",
-    "roman": "Peyara, bivinno variety, kancha",
+    "roman": "Peyara, bivinno projati, kancha",
     "category": "Fruits",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/guava-green-raw-08-0015/"
   },
@@ -1731,7 +1731,7 @@
     "code": "08_0017",
     "name_bn": "কাঁঠাল,পাকা হ",
     "name_en": "Jackfruit, ripe, raw",
-    "roman": "Kathal, paka h",
+    "roman": "Kathal, paka",
     "category": "Fruits",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/jackfruit-ripe-raw-08-0017/"
   },
@@ -1755,31 +1755,31 @@
     "code": "08_0020",
     "name_bn": "আপেল, কাঁচা",
     "name_en": "Java apple, raw",
-    "roman": "Golapjam s",
+    "roman": "Golapjam",
     "category": "Fruits",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/java-apple-raw-08-0020/"
   },
   {
     "code": "08_0021",
     "name_bn": "বরই, কাঁচা",
-    "name_en": "Jujube, raw English",
-    "roman": "Boroi 1 engali",
+    "name_en": "Jujube, raw",
+    "roman": "Boroi",
     "category": "Fruits",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/jujube-raw-english-08-0021/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/jujube-raw-08-0021/"
   },
   {
     "code": "08_0022",
     "name_bn": "লেবু, কাঁচা",
     "name_en": "Lemon, Kagoji, raw",
-    "roman": "ebu, Kagoji Citr",
+    "roman": "Lebu, Kagoji",
     "category": "Fruits",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/lemon-kagoji-raw-08-0022/"
   },
   {
     "code": "08_0023",
     "name_bn": "মোসাম্বি/মিষ্টি লেবু, কাঁচা",
-    "name_en": "Lime, Sweet, raw",
-    "roman": "ushambee Citr",
+    "name_en": "Lime, sweet, raw",
+    "roman": "Mushambee",
     "category": "Fruits",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/lime-sweet-raw-08-0023/"
   },
@@ -1843,14 +1843,14 @@
     "code": "08_0031",
     "name_bn": "কমলা,বিভিন্ন প্রজাতি",
     "name_en": "Orange, raw",
-    "roman": "Komola, bivinno projati",
+    "roman": "Komola",
     "category": "Fruits",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/orange-raw-08-0031/"
   },
   {
     "code": "08_0032",
     "name_bn": "কমলা, কাঁচা, পাকা",
-    "name_en": "Orange, Sweet, ripe, raw",
+    "name_en": "Orange, sweet, ripe, raw",
     "roman": "Malta, paka",
     "category": "Fruits",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/orange-sweet-ripe-raw-08-0032/"
@@ -1859,7 +1859,7 @@
     "code": "08_0033",
     "name_bn": "তালের শাঁস, কাঁচা",
     "name_en": "Palmyra palm, cotyledon, raw",
-    "roman": "Kochi tal er shas",
+    "roman": "Kochi taal er shas",
     "category": "Fruits",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/palmyra-palm-cotyledon-raw-08-0033/"
   },
@@ -1906,16 +1906,16 @@
   {
     "code": "08_0039",
     "name_bn": "বেদানা, কাঁচা, পাকা",
-    "name_en": "Pomegranate, ripe, with seed, raw English",
-    "roman": "Bedana, paka, bichi soho engali",
+    "name_en": "Pomegranate, ripe, with seed, raw",
+    "roman": "Bedana, paka, bichi soho",
     "category": "Fruits",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/pomegranate-ripe-with-seed-raw-english-08-0039/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/pomegranate-ripe-with-seed-raw-08-0039/"
   },
   {
     "code": "08_0040",
     "name_bn": "জাম্বুরা, কাঁচা",
     "name_en": "Pomelo, raw",
-    "roman": "ambura Ci",
+    "roman": "Zambura",
     "category": "Fruits",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/pomelo-raw-08-0040/"
   },
@@ -1930,18 +1930,18 @@
   {
     "code": "08_0042",
     "name_bn": "তরমুজ, পাকা",
-    "name_en": "Watermelon, ripe, ra",
-    "roman": "w Tarmuz, lal, paka",
+    "name_en": "Watermelon, ripe, raw",
+    "roman": "Tarmuz, lal, paka",
     "category": "Fruits",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/watermelon-ripe-ra-08-0042/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/watermelon-ripe-raw-08-0042/"
   },
   {
     "code": "08_0043",
     "name_bn": "আপেল, কাঁচা, পাকা",
-    "name_en": "Woodapple, ripe, raw",
+    "name_en": "Wood apple, ripe, raw",
     "roman": "Bel, paka",
     "category": "Fruits",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/woodapple-ripe-raw-08-0043/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/wood-apple-ripe-raw-08-0043/"
   },
   {
     "code": "09_0001",
@@ -1962,10 +1962,10 @@
   {
     "code": "09_0003",
     "name_bn": "ওলুয়া",
-    "name_en": "Anchovy, Goldspotted grebadier, raw",
+    "name_en": "Anchovy, Gold spotted grebadier, raw",
     "roman": "Olua",
     "category": "Fish, shellfish and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/anchovy-goldspotted-grebadier-raw-09-0003/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/anchovy-gold-spotted-grebadier-raw-09-0003/"
   },
   {
     "code": "09_0004",
@@ -1978,10 +1978,10 @@
   {
     "code": "09_0005",
     "name_bn": "সরপুঁটি",
-    "name_en": "Olive barb / Sarpunti, raw",
+    "name_en": "Barb, Olive, raw",
     "roman": "Sorpunti",
     "category": "Fish, shellfish and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/olive-barb-sarpunti-raw-09-0005/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/barb-olive-raw-09-0005/"
   },
   {
     "code": "09_0006",
@@ -2018,18 +2018,18 @@
   {
     "code": "09_0010",
     "name_bn": "বোয়াল,কাঁটা ছাড়া",
-    "name_en": "Boal,without bones, raw",
-    "roman": "boal, kata chara",
+    "name_en": "Boal, without bones, raw",
+    "roman": "Boal, kata chara",
     "category": "Fish, shellfish and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/boal-without-bones-raw-09-0010/"
   },
   {
     "code": "09_0011",
     "name_bn": "ফলি",
-    "name_en": "Bronze featherback, raw",
+    "name_en": "Bronze feather back, raw",
     "roman": "Foli",
     "category": "Fish, shellfish and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/bronze-featherback-raw-09-0011/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/bronze-feather-back-raw-09-0011/"
   },
   {
     "code": "09_0012",
@@ -2050,10 +2050,10 @@
   {
     "code": "09_0014",
     "name_bn": "পাবদা",
-    "name_en": "Catfish, Pabdah, raw",
+    "name_en": "Catfish, Pabda, raw",
     "roman": "Pabda",
     "category": "Fish, shellfish and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/catfish-pabdah-raw-09-0014/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/catfish-pabda-raw-09-0014/"
   },
   {
     "code": "09_0015",
@@ -2066,10 +2066,10 @@
   {
     "code": "09_0016",
     "name_bn": "চাঁদা,রাঙা,চোখ সহ",
-    "name_en": "Chanda, Indian glassy fish, eyes included, raw",
-    "roman": "Chanda, Ranga, chokh soho",
+    "name_en": "Chanda, Indian glaasy fish, eyes included, raw",
+    "roman": "Chanda, ranga, chokh soho",
     "category": "Fish, shellfish and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/chanda-indian-glassy-fish-eyes-included-raw-09-0016/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/chanda-indian-glaasy-fish-eyes-included-raw-09-0016/"
   },
   {
     "code": "09_0017",
@@ -2090,26 +2090,26 @@
   {
     "code": "09_0019",
     "name_bn": "চিতল,কাঁটা ছাড়া",
-    "name_en": "Clown knifefish, without bones, raw",
-    "roman": "chital, kata chara",
+    "name_en": "Clown knife fish, without bones, raw",
+    "roman": "Chital, kata chara",
     "category": "Fish, shellfish and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/clown-knifefish-without-bones-raw-09-0019/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/clown-knife-fish-without-bones-raw-09-0019/"
   },
   {
     "code": "09_0020",
     "name_bn": "কার্প মাছ, কাঁটা ছাড়া, কাঁচা",
     "name_en": "Common carp, without bones, raw",
-    "roman": "Commmon carp, kata chara",
+    "roman": "Common carp, kata chara",
     "category": "Fish, shellfish and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/common-carp-without-bones-raw-09-0020/"
   },
   {
     "code": "09_0021",
     "name_bn": "পোয়া মাছ, কাঁটা ছাড়া, কাঁচা",
-    "name_en": "Croaker, Blackspotted, without bones, raw",
-    "roman": "Poa, kata chara d",
+    "name_en": "Croaker, Black spotted, without bones, raw",
+    "roman": "Poa, kata chara",
     "category": "Fish, shellfish and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/croaker-blackspotted-without-bones-raw-09-0021/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/croaker-black-spotted-without-bones-raw-09-0021/"
   },
   {
     "code": "09_0022",
@@ -2123,7 +2123,7 @@
     "code": "09_0023",
     "name_bn": "কাতলা, চামড়াসহ, কাঁচা",
     "name_en": "Fish (Catla, Mrigal, Rohu), dorsal with skin, raw",
-    "roman": "0.047",
+    "roman": "Macher gada (Katla, Mrigal, Rui)",
     "category": "Fish, shellfish and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/fish-catla-mrigal-rohu-dorsal-with-skin-raw-09-0023/"
   },
@@ -2131,17 +2131,17 @@
     "code": "09_0024",
     "name_bn": "কাতলা, চামড়াসহ, কাঁচা",
     "name_en": "Fish (Catla, Mrigal, Rohu), ventral with skin, raw",
-    "roman": "0.11",
+    "roman": "Macher peti (Katla, Mrigal, Rui)",
     "category": "Fish, shellfish and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/fish-catla-mrigal-rohu-ventral-with-skin-raw-09-0024/"
   },
   {
     "code": "09_0025",
     "name_bn": "কাচকি",
-    "name_en": "Kachki, bivinno projati",
-    "roman": "",
+    "name_en": "Ganges river sprat, combined species, raw",
+    "roman": "Kachki, bivinno projati",
     "category": "Fish, shellfish and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/kachki-bivinno-projati-09-0025/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/ganges-river-sprat-combined-species-raw-09-0025/"
   },
   {
     "code": "09_0026",
@@ -2162,23 +2162,23 @@
   {
     "code": "09_0028",
     "name_bn": "গুইজ্জা",
-    "name_en": "Giant river-catfish, raw Foodname in",
+    "name_en": "Giant river-catfish, raw",
     "roman": "Guizza",
     "category": "Fish, shellfish and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/giant-river-catfish-raw-foodname-in-09-0028/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/giant-river-catfish-raw-09-0028/"
   },
   {
     "code": "09_0029",
     "name_bn": "ভেটকি, শুকনা",
     "name_en": "Giant sea perch, whole, dried",
-    "roman": "",
+    "roman": "Vetkee, shutki",
     "category": "Fish, shellfish and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/giant-sea-perch-whole-dried-09-0029/"
   },
   {
     "code": "09_0030",
     "name_bn": "ভেটকি,কাঁটা ছাড়া",
-    "name_en": "Giant sea perch,without bones, raw",
+    "name_en": "Giant sea perch, without bones, raw",
     "roman": "Vetkee, kata chara",
     "category": "Fish, shellfish and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/giant-sea-perch-without-bones-raw-09-0030/"
@@ -2202,10 +2202,10 @@
   {
     "code": "09_0033",
     "name_bn": "ইলিশ",
-    "name_en": "Hilsa, raw",
+    "name_en": "Hilsha, without bones, raw",
     "roman": "Ilish, kata chara",
     "category": "Fish, shellfish and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/hilsa-raw-09-0033/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/hilsha-without-bones-raw-09-0033/"
   },
   {
     "code": "09_0034",
@@ -2219,7 +2219,7 @@
     "code": "09_0035",
     "name_bn": "লাক্ষা, কাঁটা ছাড়া, কাঁচা",
     "name_en": "Indian threadfin, without bones, raw",
-    "roman": "Lakkha, gada, kata chara i",
+    "roman": "Lakkha, gada, kata chara",
     "category": "Fish, shellfish and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/indian-threadfin-without-bones-raw-09-0035/"
   },
@@ -2227,7 +2227,7 @@
     "code": "09_0036",
     "name_bn": "সুরমা/বিজোরাম, কাঁটা ছাড়া, কাঁচা",
     "name_en": "Indo-pacific king mackerel, without bones, raw",
-    "roman": "Surma/ Bijoram, kata chara g",
+    "roman": "Surma/ Bijoram, kata chara",
     "category": "Fish, shellfish and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/indo-pacific-king-mackerel-without-bones-raw-09-0036/"
   },
@@ -2235,22 +2235,22 @@
     "code": "09_0037",
     "name_bn": "ঘনিয়া মাছ, কাঁটা ছাড়া, কাঁচা",
     "name_en": "Kuria labeo, without bones, raw",
-    "roman": "onia",
+    "roman": "Gonia, kata chara",
     "category": "Fish, shellfish and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/kuria-labeo-without-bones-raw-09-0037/"
   },
   {
     "code": "09_0038",
     "name_bn": "ক্যাটফিশ, কাঁটা ছাড়া, লাল, কাঁচা",
-    "name_en": "Long- Ayr whiskered catfish, without bones, raw",
-    "roman": "e, kata chara",
+    "name_en": "Long-whiskered catfish, without bones, raw",
+    "roman": "Ayre, kata chara",
     "category": "Fish, shellfish and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/long-ayr-whiskered-catfish-without-bones-raw-09-0038/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/long-whiskered-catfish-without-bones-raw-09-0038/"
   },
   {
     "code": "09_0039",
     "name_bn": "চম্পা",
-    "name_en": "Mackerel, Narrow-barred Spanish, raw",
+    "name_en": "Mackerel, narrow-barred Spanish, raw",
     "roman": "Chompa",
     "category": "Fish, shellfish and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/mackerel-narrow-barred-spanish-raw-09-0039/"
@@ -2274,23 +2274,23 @@
   {
     "code": "09_0042",
     "name_bn": "চেলা,নারকেলি",
-    "name_en": "Minnow, Largescale razorbelly, raw",
-    "roman": "Chela, Narkeli",
+    "name_en": "Minnow, Large scale razorbelly, raw",
+    "roman": "Chela, narkeli",
     "category": "Fish, shellfish and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/minnow-largescale-razorbelly-raw-09-0042/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/minnow-large-scale-razorbelly-raw-09-0042/"
   },
   {
     "code": "09_0043",
     "name_bn": "মলা মাছ, চোখসহ, কাঁচা",
     "name_en": "Mola carplet, whole, eyes included, raw",
-    "roman": "Mola, chokh soho m",
+    "roman": "Mola, chokh soho",
     "category": "Fish, shellfish and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/mola-carplet-whole-eyes-included-raw-09-0043/"
   },
   {
     "code": "09_0044",
     "name_bn": "মৃগেল,চোখ সহ",
-    "name_en": "Mrigal carp eyes included, raw",
+    "name_en": "Mrigal carp, eyes included, raw",
     "roman": "Mrigal, chokh soho",
     "category": "Fish, shellfish and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/mrigal-carp-eyes-included-raw-09-0044/"
@@ -2298,16 +2298,16 @@
   {
     "code": "09_0045",
     "name_bn": "পারশে",
-    "name_en": "Mullet, Goldspot, raw",
+    "name_en": "Mullet, Gold spot, raw",
     "roman": "Parshe",
     "category": "Fish, shellfish and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/mullet-goldspot-raw-09-0045/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/mullet-gold-spot-raw-09-0045/"
   },
   {
     "code": "09_0046",
     "name_bn": "ঝিনুক, কাঁচা",
     "name_en": "Mussel/Clam, mixed species, raw",
-    "roman": "Jhinuk a m",
+    "roman": "Jhinuk",
     "category": "Fish, shellfish and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/mussel-clam-mixed-species-raw-09-0046/"
   },
@@ -2330,16 +2330,16 @@
   {
     "code": "09_0049",
     "name_bn": "রূপচাঁদা,কালো,প্রজাতি",
-    "name_en": "Pomfret, Black, raw b",
-    "roman": "rupchanda, kalo, projati",
+    "name_en": "Pomfret, Black, raw",
+    "roman": "Rupchanda, kalo, bivinno projati",
     "category": "Fish, shellfish and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/pomfret-black-raw-b-09-0049/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/pomfret-black-raw-09-0049/"
   },
   {
     "code": "09_0050",
     "name_bn": "রূপচাঁদা, কাঁচা",
     "name_en": "Pomfret, Chinese Silver, raw",
-    "roman": "rupchanda, hinese Sada",
+    "roman": "Rupchanda, China sada",
     "category": "Fish, shellfish and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/pomfret-chinese-silver-raw-09-0050/"
   },
@@ -2347,7 +2347,7 @@
     "code": "09_0051",
     "name_bn": "রূপচাঁদা, শুকনা",
     "name_en": "Pomfret, Silver, dried",
-    "roman": "rupchanda, ada, shutki",
+    "roman": "Rupchanda, sada, shutki",
     "category": "Fish, shellfish and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/pomfret-silver-dried-09-0051/"
   },
@@ -2355,23 +2355,23 @@
     "code": "09_0052",
     "name_bn": "রূপচাঁদা,সাদা",
     "name_en": "Pomfret, Silver, without bones, raw",
-    "roman": "rupchanda, Sada",
+    "roman": "Rupchanda, sada",
     "category": "Fish, shellfish and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/pomfret-silver-without-bones-raw-09-0052/"
   },
   {
     "code": "09_0053",
     "name_bn": "চিংড়ি, কাঁচা",
-    "name_en": "Prawn, Birma river prawn, raw r",
-    "roman": "chingri, Birma iver prawn",
+    "name_en": "Prawn, Birma river prawn, raw",
+    "roman": "Chingri, Birma nodir",
     "category": "Fish, shellfish and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/prawn-birma-river-prawn-raw-r-09-0053/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/prawn-birma-river-prawn-raw-09-0053/"
   },
   {
     "code": "09_0054",
     "name_bn": "চিংড়ি,গলদা",
     "name_en": "Prawn, Giant river prawn, raw",
-    "roman": "chingri, Golda",
+    "roman": "Chingri, Golda",
     "category": "Fish, shellfish and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/prawn-giant-river-prawn-raw-09-0054/"
   },
@@ -2379,7 +2379,7 @@
     "code": "09_0055",
     "name_bn": "চিংড়ি,বাগদা",
     "name_en": "Prawn, Giant tiger prawn, raw",
-    "roman": "chingri, Bagda",
+    "roman": "Chingri, Bagda",
     "category": "Fish, shellfish and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/prawn-giant-tiger-prawn-raw-09-0055/"
   },
@@ -2387,7 +2387,7 @@
     "code": "09_0056",
     "name_bn": "চিংড়ি",
     "name_en": "Prawn, Hairy river prawn, raw",
-    "roman": "chingri",
+    "roman": "Chingri",
     "category": "Fish, shellfish and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/prawn-hairy-river-prawn-raw-09-0056/"
   },
@@ -2395,7 +2395,7 @@
     "code": "09_0057",
     "name_bn": "চিংড়ি",
     "name_en": "Prawn, Indian white prawn, raw",
-    "roman": "chingri",
+    "roman": "Chingri sada, nodir",
     "category": "Fish, shellfish and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/prawn-indian-white-prawn-raw-09-0057/"
   },
@@ -2403,17 +2403,17 @@
     "code": "09_0058",
     "name_bn": "চিংড়ি,নদীর",
     "name_en": "Prawn, Monsoon river prawn, raw",
-    "roman": "chingri, Nodir",
+    "roman": "Chingri, nodir",
     "category": "Fish, shellfish and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/prawn-monsoon-river-prawn-raw-09-0058/"
   },
   {
     "code": "09_0059",
     "name_bn": "রুই",
-    "name_en": "Rohu, raw",
+    "name_en": "Rohu, river, raw",
     "roman": "Rui, nodir",
     "category": "Fish, shellfish and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/rohu-raw-09-0059/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/rohu-river-raw-09-0059/"
   },
   {
     "code": "09_0060",
@@ -2466,15 +2466,15 @@
   {
     "code": "09_0066",
     "name_bn": "টাটকিনি",
-    "name_en": "Stone roller, raw Ta",
-    "roman": "tatkini",
+    "name_en": "Stone roller, raw",
+    "roman": "Tatkini",
     "category": "Fish, shellfish and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/stone-roller-raw-ta-09-0066/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/stone-roller-raw-09-0066/"
   },
   {
     "code": "09_0067",
     "name_bn": "শোল,কাঁটা ছাড়া",
-    "name_en": "Striped snake- head, raw",
+    "name_en": "Striped snake-head, raw",
     "roman": "Shol, kata chara",
     "category": "Fish, shellfish and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/striped-snake-head-raw-09-0067/"
@@ -2482,10 +2482,10 @@
   {
     "code": "09_0068",
     "name_bn": "তেলাপিয়া, কাঁচা",
-    "name_en": "Tilapia, without bon raw",
-    "roman": "es, Telapia, kata chara",
+    "name_en": "Tilapia, without bones, raw",
+    "roman": "Telapia, kata chara",
     "category": "Fish, shellfish and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/tilapia-without-bon-raw-09-0068/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/tilapia-without-bones-raw-09-0068/"
   },
   {
     "code": "09_0069",
@@ -2531,31 +2531,31 @@
     "code": "10_0002",
     "name_bn": "গরুর মাংস, কাঁচা",
     "name_en": "Beef, meat, lean, boneless, raw",
-    "roman": "Gorur mangsaw, har o chorbi chara",
+    "roman": "Gorur mangsaw, harh o chorbi chara",
     "category": "Meat, poultry and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/beef-meat-lean-boneless-raw-10-0002/"
   },
   {
     "code": "10_0003",
     "name_bn": "গরুর মাংস, কাঁচা",
-    "name_en": "Beef, meat, 15- 20 % fat, boneless, raw",
-    "roman": "Gorur mangsaw, har chara",
+    "name_en": "Beef, meat, 15-20% fat, boneless, raw",
+    "roman": "Gorur mangsaw, harh chara",
     "category": "Meat, poultry and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/beef-meat-15-20-fat-boneless-raw-10-0003/"
   },
   {
     "code": "10_0004",
     "name_bn": "গরুর মাংস, কাঁচা",
-    "name_en": "Beef, mince, lean, raw English",
-    "roman": "Gorur mangsaw, kima engali",
+    "name_en": "Beef, mince, lean, raw",
+    "roman": "Gorur mangsaw, kima",
     "category": "Meat, poultry and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/beef-mince-lean-raw-english-10-0004/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/beef-mince-lean-raw-10-0004/"
   },
   {
     "code": "10_0005",
     "name_bn": "মহিষের মাংস, কাঁচা",
     "name_en": "Buffalo meat, raw",
-    "roman": "Mohish er mangsaw",
+    "roman": "Mohisher mangsaw",
     "category": "Meat, poultry and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/buffalo-meat-raw-10-0005/"
   },
@@ -2587,7 +2587,7 @@
     "code": "10_0009",
     "name_bn": "হাঁস এর মাংস",
     "name_en": "Duck, meat, raw",
-    "roman": "Hash er mangsaw",
+    "roman": "Hasher mangshaw",
     "category": "Meat, poultry and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/duck-meat-raw-10-0009/"
   },
@@ -2595,7 +2595,7 @@
     "code": "10_0010",
     "name_bn": "ব্যাঙের রান, কাঁচা",
     "name_en": "Frog, legs, raw",
-    "roman": "Bang Bu me",
+    "roman": "Bang",
     "category": "Meat, poultry and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/frog-legs-raw-10-0010/"
   },
@@ -2610,16 +2610,16 @@
   {
     "code": "10_0012",
     "name_bn": "খাসির মাংস, কাঁচা",
-    "name_en": "Lamb/mutton, meat moderately fat, raw",
-    "roman": "erar mangsaw Capr",
+    "name_en": "Lamb/mutton, meat, moderately fat, raw",
+    "roman": "Verar mangsaw",
     "category": "Meat, poultry and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/lamb-mutton-meat-moderately-fat-raw-10-0012/"
   },
   {
     "code": "10_0013",
     "name_bn": "খাসির মাংস, কাঁচা",
-    "name_en": "Lamb/Mutton, liver,raw",
-    "roman": "erar koliza Ovis",
+    "name_en": "Lamb/Mutton, liver, raw",
+    "roman": "Verar koliza",
     "category": "Meat, poultry and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/lamb-mutton-liver-raw-10-0013/"
   },
@@ -2634,10 +2634,10 @@
   {
     "code": "10_0015",
     "name_bn": "শূকরের মাংস, কাঁচা",
-    "name_en": "Pork, meat, <5 % fat, raw m",
-    "roman": "hukorer Su angsaw",
+    "name_en": "Pork, meat, <5 % fat, raw",
+    "roman": "Shukorer mangsaw",
     "category": "Meat, poultry and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/pork-meat-5-fat-raw-m-10-0015/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/pork-meat-5-fat-raw-10-0015/"
   },
   {
     "code": "10_0016",
@@ -2650,10 +2650,10 @@
   {
     "code": "11_0001",
     "name_bn": "মুরগি, কাঁচা",
-    "name_en": "Eggs, chicken, farmed, raw",
+    "name_en": "Egg, chicken, farmed, raw",
     "roman": "Murgir dim, farm er",
     "category": "Eggs and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/eggs-chicken-farmed-raw-11-0001/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/egg-chicken-farmed-raw-11-0001/"
   },
   {
     "code": "11_0002",
@@ -2666,32 +2666,32 @@
   {
     "code": "11_0003",
     "name_bn": "মুরগি, কাঁচা",
-    "name_en": "Egg, chicken, yolk, raw",
+    "name_en": "Egg, chicken, native, yolk, raw",
     "roman": "Murgir dim er kusum, deshi",
     "category": "Eggs and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/egg-chicken-yolk-raw-11-0003/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/egg-chicken-native-yolk-raw-11-0003/"
   },
   {
     "code": "11_0004",
     "name_bn": "হাঁস এর ডিম",
     "name_en": "Egg, duck, whole, raw",
-    "roman": "Hash er dim",
+    "roman": "Hasher dim",
     "category": "Eggs and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/egg-duck-whole-raw-11-0004/"
   },
   {
     "code": "11_0005",
     "name_bn": "মুরগির ডিম,সিদ্ধ,লবণ ছাড়া",
-    "name_en": "Eggs, chicken, farmned boiled* (without salt)",
-    "roman": "Murgir dim, siddha, lobon chara",
+    "name_en": "Egg, chicken, farmed, boiled* (without salt)",
+    "roman": "Murgir dim siddha, lobon chara",
     "category": "Eggs and their products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/eggs-chicken-farmned-boiled-without-salt-11-0005/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/egg-chicken-farmed-boiled-without-salt-11-0005/"
   },
   {
     "code": "11_0006",
     "name_bn": "দেশি মুরগির ডিম সিদ্ধ,লবণ ছাড়া",
     "name_en": "Egg, chicken, native, boiled* (without salt)",
-    "roman": "Deshi Murgir dim siddha, lobon chara",
+    "roman": "Deshi murgir dim siddha, lobon chara",
     "category": "Eggs and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/egg-chicken-native-boiled-without-salt-11-0006/"
   },
@@ -2699,7 +2699,7 @@
     "code": "11_0007",
     "name_bn": "হাঁস এর ডিম,সিদ্ধ,লবণ ছাড়া",
     "name_en": "Egg, duck, whole, boiled* (without salt)",
-    "roman": "Hash er dim, siddha, lobon chara",
+    "roman": "Hasher dim siddha, lobon chara",
     "category": "Eggs and their products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/egg-duck-whole-boiled-without-salt-11-0007/"
   },
@@ -2747,7 +2747,7 @@
     "code": "12_0006",
     "name_bn": "গুঁড়া দুধ,গরু",
     "name_en": "Milk, cow, powder, whole",
-    "roman": "Gura dudh, Goru",
+    "roman": "Gura dudh, Goru, noni soho",
     "category": "Milk and its products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/milk-cow-powder-whole-12-0006/"
   },
@@ -2762,16 +2762,16 @@
   {
     "code": "12_0008",
     "name_bn": "গরুর দুধ, পূর্ণচর্বিযুক্ত",
-    "name_en": "Milk, cow, whole fat (pasteurised, UTH)",
-    "roman": "Gorur dudh, purno noni-jukto",
+    "name_en": "Milk, cow, whole fat (pasteurized, UTH)",
+    "roman": "Gorur dudh, purno noni soho",
     "category": "Milk and its products",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/milk-cow-whole-fat-pasteurised-uth-12-0008/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/milk-cow-whole-fat-pasteurized-uth-12-0008/"
   },
   {
     "code": "12_0009",
     "name_bn": "গরুর দুধ",
     "name_en": "Milk, cow, whole, condensed, sweetened",
-    "roman": "Kondense milk, Goru, chini- jukto",
+    "roman": "Kondense milk, Goru, chini soho",
     "category": "Milk and its products",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/milk-cow-whole-condensed-sweetened-12-0009/"
   },
@@ -2819,7 +2819,7 @@
     "code": "13_0002",
     "name_bn": "তুলাবীজের তেল",
     "name_en": "Cottonseed oil",
-    "roman": "Tular bij er telGoss herb",
+    "roman": "Tular bij er tel",
     "category": "Fat and oils",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/cottonseed-oil-13-0002/"
   },
@@ -2843,7 +2843,7 @@
     "code": "13_0005",
     "name_bn": "বনস্পতি ঘি",
     "name_en": "Ghee, vegetable",
-    "roman": "Dalda/Bonosh pati",
+    "roman": "Dalda/Bonoshpati",
     "category": "Fat and oils",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/ghee-vegetable-13-0005/"
   },
@@ -2906,7 +2906,7 @@
   {
     "code": "14_0001",
     "name_bn": "ডাবের পানি",
-    "name_en": "Coconut Water",
+    "name_en": "Coconut water",
     "roman": "Daber pani",
     "category": "Beverages",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/coconut-water-14-0001/"
@@ -2947,7 +2947,7 @@
     "code": "14_0006",
     "name_bn": "আখের রস",
     "name_en": "Sugar cane Juice",
-    "roman": "Akher Ros",
+    "roman": "Akher ross",
     "category": "Beverages",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/sugar-cane-juice-14-0006/"
   },
@@ -2995,7 +2995,7 @@
     "code": "15_0002",
     "name_bn": "পানপাতা, কাঁচা",
     "name_en": "Betel leaves, raw",
-    "roman": "pata",
+    "roman": "Pan pata",
     "category": "Miscellaneous",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/betel-leaves-raw-15-0002/"
   },
@@ -3011,25 +3011,25 @@
     "code": "15_0004",
     "name_bn": "আখের গুড়",
     "name_en": "Jaggery, sugarcane, solid",
-    "roman": "Gur, Akh o",
+    "roman": "Gur, Akh",
     "category": "Miscellaneous",
     "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/jaggery-sugarcane-solid-15-0004/"
   },
   {
     "code": "15_0005",
     "name_bn": "খেজুরের গুড়",
-    "name_en": "Jaggery/Panela, date pulm",
+    "name_en": "Jaggery/Panela, date palm",
     "roman": "Gur, Khejur",
     "category": "Miscellaneous",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/jaggery-panela-date-pulm-15-0005/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/jaggery-panela-date-palm-15-0005/"
   },
   {
     "code": "15_0006",
     "name_bn": "নলেন গুড়",
-    "name_en": "Jagggery liquid, date plum",
+    "name_en": "Jagggery liquid, date palm",
     "roman": "Nolen gur",
     "category": "Miscellaneous",
-    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/jagggery-liquid-date-plum-15-0006/"
+    "url": "https://probalsarpv-byte.github.io/bangladesh-food-composition-blogger/food/jagggery-liquid-date-palm-15-0006/"
   },
   {
     "code": "15_0007",
